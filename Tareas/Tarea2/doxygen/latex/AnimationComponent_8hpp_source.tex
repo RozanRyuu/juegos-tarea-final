@@ -1,0 +1,29 @@
+\doxysection{Animation\+Component.\+hpp}
+\hypertarget{AnimationComponent_8hpp_source}{}\label{AnimationComponent_8hpp_source}\index{src/Components/AnimationComponent.hpp@{src/Components/AnimationComponent.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ ANIMATIONCOMPONENT\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ ANIMATIONCOMPONENT\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <SDL2/SDL.h>}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00009\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structAnimationComponent}{AnimationComponent}}\ \{}
+\DoxyCodeLine{00010\ \ \ \ \ \textcolor{keywordtype}{int}\ numFrames;}
+\DoxyCodeLine{00011\ \ \ \ \ \textcolor{keywordtype}{int}\ currentFrame;}
+\DoxyCodeLine{00012\ \ \ \ \ \textcolor{keywordtype}{int}\ frameSpeedRate;}
+\DoxyCodeLine{00013\ \ \ \ \ \textcolor{keywordtype}{bool}\ isLoop;}
+\DoxyCodeLine{00014\ \ \ \ \ \textcolor{keywordtype}{int}\ startTime;}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00022\ \ \ \ \ \mbox{\hyperlink{structAnimationComponent_a9dbe4e13af4b9aa24adb651460794957}{AnimationComponent}}(\textcolor{keywordtype}{int}\ numFrames\ =\ 1,\ \textcolor{keywordtype}{int}\ frameSpeedRate\ =\ 1}
+\DoxyCodeLine{00023\ \ \ \ \ \ \ \ \ ,\ \textcolor{keywordtype}{bool}\ isLoop\ =\ \textcolor{keyword}{true})\ \{}
+\DoxyCodeLine{00024\ \ \ \ \ \ \ \ \ this-\/>numFrames\ =\ numFrames;}
+\DoxyCodeLine{00025\ \ \ \ \ \ \ \ \ this-\/>frameSpeedRate\ =\ frameSpeedRate;}
+\DoxyCodeLine{00026\ \ \ \ \ \ \ \ \ this-\/>currentFrame\ =\ 1;}
+\DoxyCodeLine{00027\ \ \ \ \ \ \ \ \ this-\/>isLoop\ =\ isLoop;}
+\DoxyCodeLine{00028\ \ \ \ \ \ \ \ \ this-\/>startTime\ =\ SDL\_GetTicks();}
+\DoxyCodeLine{00029\ \ \ \ \ \}}
+\DoxyCodeLine{00030\ \};}
+\DoxyCodeLine{00031\ }
+\DoxyCodeLine{00032\ \textcolor{preprocessor}{\#endif\ \ }\textcolor{comment}{//\ \ ANIMATIONCOMPONENT\_HPP}}
+
+\end{DoxyCode}

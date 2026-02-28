@@ -1,0 +1,147 @@
+\doxysection{Damage\+System.\+hpp}
+\hypertarget{DamageSystem_8hpp_source}{}\label{DamageSystem_8hpp_source}\index{src/Systems/DamageSystem.hpp@{src/Systems/DamageSystem.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ DAMAGESYSTEM\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ DAMAGESYSTEM\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <memory>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}../ECS/ECS.hpp"{}}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ "{}../Components/CircleColliderComponent.hpp"{}}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ "{}../Components/LifeCountComponent.hpp"{}}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ "{}../Components/ScriptComponent.hpp"{}}}
+\DoxyCodeLine{00011\ }
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ "{}../EventManager/EventManager.hpp"{}}}
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\#include\ "{}../Events/CollisionEvent.hpp"{}}}
+\DoxyCodeLine{00014\ }
+\DoxyCodeLine{00020\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classDamageSystem}{DamageSystem}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{classSystem}{System}}\ \{}
+\DoxyCodeLine{00021\ }
+\DoxyCodeLine{00022\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00023\ }
+\DoxyCodeLine{00029\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classDamageSystem_aa7beb30dc530f19dd3dcef56c2941a3b}{DamageSystem}}()\ \{}
+\DoxyCodeLine{00030\ \ \ \ \ \ \ \ \ \ \ \ \ RequiredComponent<CircleColliderComponent>();}
+\DoxyCodeLine{00031\ \ \ \ \ \ \ \ \ \};}
+\DoxyCodeLine{00032\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00038\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classDamageSystem_a791a630be7d9ec4a6d1d38509460a5ce}{SubscribeToCollisionEvent}}(std::unique\_ptr<EventManager>\&\ }
+\DoxyCodeLine{00039\ \ \ \ \ \ \ \ \ \ \ \ \ eventManager)\ \{}
+\DoxyCodeLine{00040\ \ \ \ \ \ \ \ \ \ \ \ \ eventManager-\/>SuscribersToEvent<\mbox{\hyperlink{classCollisionEvent}{CollisionEvent}},\ \mbox{\hyperlink{classDamageSystem}{DamageSystem}}>}
+\DoxyCodeLine{00041\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{keyword}{this},\ \&\mbox{\hyperlink{classDamageSystem_a5ca0f5cd89b13034d19702ae11d4c323}{DamageSystem::OnCollision}});}
+\DoxyCodeLine{00042\ \ \ \ \ \ \ \ \ \};}
+\DoxyCodeLine{00043\ }
+\DoxyCodeLine{00048\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classDamageSystem_a5ca0f5cd89b13034d19702ae11d4c323}{OnCollision}}(\mbox{\hyperlink{classCollisionEvent}{CollisionEvent}}\&\ e)\{}
+\DoxyCodeLine{00049\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (e.a.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}Bullet"{}}\ \&\&\ }
+\DoxyCodeLine{00050\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}Bullet"{}})\ \{}
+\DoxyCodeLine{00051\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{00052\ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ ((e.a.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}Bullet"{}}\ \&\&\ }
+\DoxyCodeLine{00053\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}Bullet\_enemy"{}})\ ||(\ }
+\DoxyCodeLine{00054\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}Bullet"{}}\ \&\&\ }
+\DoxyCodeLine{00055\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.a.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}Bullet\_enemy"{}}))\ \{}
+\DoxyCodeLine{00056\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{00057\ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (e.a.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}Enemy"{}}\ \&\&\ }
+\DoxyCodeLine{00058\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}Enemy"{}})\ \{}
+\DoxyCodeLine{00059\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{00060\ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ ((e.a.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}Enemy"{}}\ \&\&\ }
+\DoxyCodeLine{00061\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}Bullet\_enemy"{}})\ ||\ (}
+\DoxyCodeLine{00062\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}Enemy"{}}\ \&\&\ }
+\DoxyCodeLine{00063\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.a.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}Bullet\_enemy"{}}))\ \{}
+\DoxyCodeLine{00064\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{00065\ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ ((e.a.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}Bullet"{}}\ \&\&\ }
+\DoxyCodeLine{00066\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}Enemy"{}})\ ||\ (}
+\DoxyCodeLine{00067\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}Bullet"{}}\ \&\&\ }
+\DoxyCodeLine{00068\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.a.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}Enemy"{}}))\ \{}
+\DoxyCodeLine{00069\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (e.a.HasComponent<\mbox{\hyperlink{structLifeCountComponent}{LifeCountComponent}}>())\ \{}
+\DoxyCodeLine{00070\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (e.a.GetComponent<\mbox{\hyperlink{structLifeCountComponent}{LifeCountComponent}}>().lifeCount\ >\ 0)\ \{}
+\DoxyCodeLine{00071\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.a.GetComponent<\mbox{\hyperlink{structLifeCountComponent}{LifeCountComponent}}>().lifeCount\ -\/=\ 1;}
+\DoxyCodeLine{00072\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.Kill();}
+\DoxyCodeLine{00073\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{00074\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{00075\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.a.GetComponent<\mbox{\hyperlink{structScriptComponent}{ScriptComponent}}>().onClick();}
+\DoxyCodeLine{00076\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.a.Kill();}
+\DoxyCodeLine{00077\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{00078\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00079\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00080\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (e.b.HasComponent<\mbox{\hyperlink{structLifeCountComponent}{LifeCountComponent}}>())\ \{}
+\DoxyCodeLine{00081\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (e.b.GetComponent<\mbox{\hyperlink{structLifeCountComponent}{LifeCountComponent}}>().lifeCount\ <\ 0)\ \{}
+\DoxyCodeLine{00082\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.GetComponent<\mbox{\hyperlink{structLifeCountComponent}{LifeCountComponent}}>().lifeCount\ -\/=\ 1;}
+\DoxyCodeLine{00083\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.a.Kill();}
+\DoxyCodeLine{00084\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{00085\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{00086\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.Kill();}
+\DoxyCodeLine{00087\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{00088\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00089\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00090\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.a.Kill();}
+\DoxyCodeLine{00091\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.Kill();}
+\DoxyCodeLine{00092\ }
+\DoxyCodeLine{00093\ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ ((e.a.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}Bullet\_enemy"{}}\ \&\&\ }
+\DoxyCodeLine{00094\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}player"{}})\ ||\ (}
+\DoxyCodeLine{00095\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}Bullet\_enemy"{}}\ \&\&}
+\DoxyCodeLine{00096\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.a.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}player"{}})\ ||\ }
+\DoxyCodeLine{00097\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (e.a.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}Enemy"{}}\ \&\&\ }
+\DoxyCodeLine{00098\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}player"{}})\ ||\ (}
+\DoxyCodeLine{00099\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}Enemy"{}}\ \&\&}
+\DoxyCodeLine{00100\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.a.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}player"{}}))\ \{}
+\DoxyCodeLine{00101\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00102\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00103\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (e.a.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}player"{}})\{}
+\DoxyCodeLine{00104\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.a.GetComponent<\mbox{\hyperlink{structScriptComponent}{ScriptComponent}}>().onClick();}
+\DoxyCodeLine{00105\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{00106\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.GetComponent<\mbox{\hyperlink{structScriptComponent}{ScriptComponent}}>().onClick();}
+\DoxyCodeLine{00107\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00108\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.a.Kill();}
+\DoxyCodeLine{00109\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.Kill();}
+\DoxyCodeLine{00110\ }
+\DoxyCodeLine{00111\ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ ((e.a.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}PowerUp"{}}\ \&\&\ }
+\DoxyCodeLine{00112\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}player"{}})\ ||\ (}
+\DoxyCodeLine{00113\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}PowerUp"{}}\ \&\&}
+\DoxyCodeLine{00114\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.a.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}player"{}}))\ \{}
+\DoxyCodeLine{00115\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{00116\ }
+\DoxyCodeLine{00117\ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ ((e.a.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}level\_2"{}}\ \&\&\ }
+\DoxyCodeLine{00118\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}player"{}})\ ||\ (}
+\DoxyCodeLine{00119\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}level\_2"{}}\ \&\&}
+\DoxyCodeLine{00120\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.a.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}player"{}}))\ \{}
+\DoxyCodeLine{00121\ }
+\DoxyCodeLine{00122\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (e.a.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}level\_2"{}})\{}
+\DoxyCodeLine{00123\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.a.GetComponent<\mbox{\hyperlink{structScriptComponent}{ScriptComponent}}>().onClick();}
+\DoxyCodeLine{00124\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{00125\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.GetComponent<\mbox{\hyperlink{structScriptComponent}{ScriptComponent}}>().onClick();}
+\DoxyCodeLine{00126\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00127\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.a.Kill();}
+\DoxyCodeLine{00128\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.Kill();}
+\DoxyCodeLine{00129\ }
+\DoxyCodeLine{00130\ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ ((e.a.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}level\_3"{}}\ \&\&\ }
+\DoxyCodeLine{00131\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}player"{}})\ ||\ (}
+\DoxyCodeLine{00132\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}level\_3"{}}\ \&\&}
+\DoxyCodeLine{00133\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.a.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}player"{}}))\ \{}
+\DoxyCodeLine{00134\ }
+\DoxyCodeLine{00135\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (e.a.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}level\_3"{}})\{}
+\DoxyCodeLine{00136\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.a.GetComponent<\mbox{\hyperlink{structScriptComponent}{ScriptComponent}}>().onClick();}
+\DoxyCodeLine{00137\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{00138\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.GetComponent<\mbox{\hyperlink{structScriptComponent}{ScriptComponent}}>().onClick();}
+\DoxyCodeLine{00139\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00140\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.a.Kill();}
+\DoxyCodeLine{00141\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.Kill();}
+\DoxyCodeLine{00142\ }
+\DoxyCodeLine{00143\ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ ((e.a.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}level\_menu"{}}\ \&\&\ }
+\DoxyCodeLine{00144\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}player"{}})\ ||\ (}
+\DoxyCodeLine{00145\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}level\_menu"{}}\ \&\&}
+\DoxyCodeLine{00146\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.a.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}player"{}}))\ \{}
+\DoxyCodeLine{00147\ }
+\DoxyCodeLine{00148\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (e.a.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}level\_menu"{}})\{}
+\DoxyCodeLine{00149\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.a.GetComponent<\mbox{\hyperlink{structScriptComponent}{ScriptComponent}}>().onClick();}
+\DoxyCodeLine{00150\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{00151\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.GetComponent<\mbox{\hyperlink{structScriptComponent}{ScriptComponent}}>().onClick();}
+\DoxyCodeLine{00152\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00153\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.a.Kill();}
+\DoxyCodeLine{00154\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.Kill();}
+\DoxyCodeLine{00155\ }
+\DoxyCodeLine{00156\ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \ \ \ }
+\DoxyCodeLine{00157\ \ \ \ \ \ \ \ \ \};}
+\DoxyCodeLine{00158\ \};}
+\DoxyCodeLine{00159\ }
+\DoxyCodeLine{00160\ \textcolor{preprocessor}{\#endif\ \ }\textcolor{comment}{//\ \ DAMAGESYSTEM\_HPP}}
+
+\end{DoxyCode}

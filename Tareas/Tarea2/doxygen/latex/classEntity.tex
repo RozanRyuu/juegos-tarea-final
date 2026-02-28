@@ -1,0 +1,59 @@
+\doxysection{Entity Class Reference}
+\hypertarget{classEntity}{}\label{classEntity}\index{Entity@{Entity}}
+
+
+Collaboration diagram for Entity\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=206pt]{classEntity__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classEntity_ac98bd610e0299cc2aa0538fb2884ab69}\label{classEntity_ac98bd610e0299cc2aa0538fb2884ab69} 
+{\bfseries Entity} (int id)
+\item 
+\Hypertarget{classEntity_a478be4b3bc1cc77e5fd92a7dda6689a4}\label{classEntity_a478be4b3bc1cc77e5fd92a7dda6689a4} 
+int {\bfseries Get\+Id} () const
+\item 
+\Hypertarget{classEntity_ab0a890ba55c9bc5830c021ace6ac3908}\label{classEntity_ab0a890ba55c9bc5830c021ace6ac3908} 
+void {\bfseries Kill} ()
+\item 
+\Hypertarget{classEntity_abeedd2b9ad7b200acca5ac2522607fad}\label{classEntity_abeedd2b9ad7b200acca5ac2522607fad} 
+bool {\bfseries operator==} (const \mbox{\hyperlink{classEntity}{Entity}} \&other) const
+\item 
+\Hypertarget{classEntity_ae2bb991352e76415d09f30aa69d6b9f4}\label{classEntity_ae2bb991352e76415d09f30aa69d6b9f4} 
+bool {\bfseries operator!=} (const \mbox{\hyperlink{classEntity}{Entity}} \&other) const
+\item 
+\Hypertarget{classEntity_abd34ebda09449554a8be0aa19106c08e}\label{classEntity_abd34ebda09449554a8be0aa19106c08e} 
+bool {\bfseries operator$>$} (const \mbox{\hyperlink{classEntity}{Entity}} \&other) const
+\item 
+\Hypertarget{classEntity_ae1b49cec9466a32749a951c2ed864b7f}\label{classEntity_ae1b49cec9466a32749a951c2ed864b7f} 
+bool {\bfseries operator$<$} (const \mbox{\hyperlink{classEntity}{Entity}} \&other) const
+\item 
+\Hypertarget{classEntity_a125342c7309de6be6e518da6bffb7452}\label{classEntity_a125342c7309de6be6e518da6bffb7452} 
+{\footnotesize template$<$typename TComponent , typename... TArgs$>$ }\\void {\bfseries Add\+Component} (TArgs \&\&... args)
+\item 
+\Hypertarget{classEntity_ae0a4dce2a3d4a1d8025b6ae037a6624f}\label{classEntity_ae0a4dce2a3d4a1d8025b6ae037a6624f} 
+{\footnotesize template$<$typename TComponent $>$ }\\void {\bfseries Remove\+Component} ()
+\item 
+\Hypertarget{classEntity_a21a5c382bca76fadf22668d51439f3a6}\label{classEntity_a21a5c382bca76fadf22668d51439f3a6} 
+{\footnotesize template$<$typename TComponent $>$ }\\bool {\bfseries Has\+Component} () const
+\item 
+\Hypertarget{classEntity_ac79960abe9d3005efc7ce39ebedc0776}\label{classEntity_ac79960abe9d3005efc7ce39ebedc0776} 
+{\footnotesize template$<$typename TComponent $>$ }\\TComponent \& {\bfseries Get\+Component} () const
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classEntity_a80cc8ec12331e7aaec78d2b6cae9a6a7}\label{classEntity_a80cc8ec12331e7aaec78d2b6cae9a6a7} 
+class \mbox{\hyperlink{classRegistry}{Registry}} \texorpdfstring{$\ast$}{*} {\bfseries registry}
+\end{DoxyCompactItemize}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+src/\+ECS/ECS.\+hpp\item 
+src/\+ECS/ECS.\+cpp\end{DoxyCompactItemize}

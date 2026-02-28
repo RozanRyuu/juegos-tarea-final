@@ -1,0 +1,60 @@
+\doxysection{Power\+Up\+System.\+hpp}
+\hypertarget{PowerUpSystem_8hpp_source}{}\label{PowerUpSystem_8hpp_source}\index{src/Systems/PowerUpSystem.hpp@{src/Systems/PowerUpSystem.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ POWERUPSYSTEM\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ POWERUPSYSTEM\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}../ECS/ECS.hpp"{}}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ "{}../EventManager/EventManager.hpp"{}}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ "{}../Events/CollisionEvent.hpp"{}}}
+\DoxyCodeLine{00010\ }
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ "{}../Components/CircleColliderComponent.hpp"{}}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ "{}../Components/TagComponent.hpp"{}}}
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\#include\ "{}../Components/TrasnformComponent.hpp"{}}}
+\DoxyCodeLine{00014\ \textcolor{preprocessor}{\#include\ "{}../Components/ShootingComponent.hpp"{}}}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00021\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classPowerUpSystem}{PowerUpSystem}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{classSystem}{System}}\ \{}
+\DoxyCodeLine{00022\ }
+\DoxyCodeLine{00023\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00024\ }
+\DoxyCodeLine{00030\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classPowerUpSystem_a73b48dfa3e93607cfcf61bd6e11ccf4c}{PowerUpSystem}}()\ \{}
+\DoxyCodeLine{00031\ \ \ \ \ \ \ \ \ \ \ \ \ RequiredComponent<CircleColliderComponent>();}
+\DoxyCodeLine{00032\ \ \ \ \ \ \ \ \ \ \ \ \ RequiredComponent<TagComponent>();}
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ \ \ \ \ RequiredComponent<TransformComponent>();}
+\DoxyCodeLine{00034\ \ \ \ \ \ \ \ \ \};}
+\DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00041\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classPowerUpSystem_a4fb01c6238c254cf3b1935fd902718fc}{SubscribeToCollisionEvent}}(std::unique\_ptr<EventManager>\&\ }
+\DoxyCodeLine{00042\ \ \ \ \ \ \ \ \ \ \ \ \ eventManager)\ \{}
+\DoxyCodeLine{00043\ \ \ \ \ \ \ \ \ \ \ \ \ eventManager-\/>SuscribersToEvent<\mbox{\hyperlink{classCollisionEvent}{CollisionEvent}},\ \mbox{\hyperlink{classPowerUpSystem}{PowerUpSystem}}>}
+\DoxyCodeLine{00044\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (\textcolor{keyword}{this},\ \&\mbox{\hyperlink{classPowerUpSystem_a3016d92fe5c4e7ffcb3e107354f24871}{PowerUpSystem::OnCollision}});}
+\DoxyCodeLine{00045\ \ \ \ \ \ \ \ \ \};}
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00051\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classPowerUpSystem_a3016d92fe5c4e7ffcb3e107354f24871}{OnCollision}}(\mbox{\hyperlink{classCollisionEvent}{CollisionEvent}}\&\ e)\{}
+\DoxyCodeLine{00052\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ ((e.a.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}PowerUp"{}}\ \&\&}
+\DoxyCodeLine{00053\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}player"{}})\ ||\ }
+\DoxyCodeLine{00054\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (e.b.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}PowerUp"{}}\ \&\&}
+\DoxyCodeLine{00055\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.a.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}player"{}}))\ \{}
+\DoxyCodeLine{00056\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (e.a.GetComponent<\mbox{\hyperlink{structTagComponent}{TagComponent}}>().tag\ ==\ \textcolor{stringliteral}{"{}PowerUp"{}})}
+\DoxyCodeLine{00057\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00058\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{auto}\&\ component\ =\ e.b.GetComponent<\mbox{\hyperlink{structShootingComponent}{ShootingComponent}}>();}
+\DoxyCodeLine{00059\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ component.cooldown\ =\ }
+\DoxyCodeLine{00060\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.a.GetComponent<\mbox{\hyperlink{structShootingComponent}{ShootingComponent}}>().cooldown;}
+\DoxyCodeLine{00061\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.a.Kill();}
+\DoxyCodeLine{00062\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{00063\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{auto}\&\ component\ =\ e.a.GetComponent<\mbox{\hyperlink{structShootingComponent}{ShootingComponent}}>();}
+\DoxyCodeLine{00064\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ component.cooldown\ =\ }
+\DoxyCodeLine{00065\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.GetComponent<\mbox{\hyperlink{structShootingComponent}{ShootingComponent}}>().cooldown;}
+\DoxyCodeLine{00066\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ e.b.Kill();}
+\DoxyCodeLine{00067\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00068\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00069\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00070\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00071\ \};}
+\DoxyCodeLine{00072\ }
+\DoxyCodeLine{00073\ \textcolor{preprocessor}{\#endif\ \ }\textcolor{comment}{//\ \ POWERUPSYSTEM\_HPP}}
+
+\end{DoxyCode}

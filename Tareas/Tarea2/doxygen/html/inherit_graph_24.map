@@ -1,0 +1,33 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$classSystem.html" title=" " alt="" coords="5,351,76,376"/>
+<area shape="rect" id="Node000001" href="$classAnimationSystem.html" title="Sistema encargado de manejar las animaciones de los sprites." alt="" coords="151,5,289,31"/>
+<area shape="poly" id="edge7_Node000000_Node000001" title=" " alt="" coords="43,337,53,267,70,179,93,95,107,63,122,40,149,24,152,28,126,44,111,65,98,97,75,180,58,268,48,337"/>
+<area shape="rect" id="Node000002" href="$classBoxColliderSystem.html" title="Sistema encargado de manejar las collisiones del componente." alt="" coords="147,55,293,80"/>
+<area shape="poly" id="edge8_Node000000_Node000002" title=" " alt="" coords="39,336,43,284,55,218,65,183,79,149,98,117,122,89,145,75,148,79,126,93,103,120,84,151,70,185,60,219,48,285,45,337"/>
+<area shape="rect" id="Node000003" href="$classCameraMovementSystem.html" title="Sistema encargado de manejar el movimiento de la camara." alt="" coords="124,104,316,129"/>
+<area shape="poly" id="edge9_Node000000_Node000003" title=" " alt="" coords="41,336,48,293,62,240,85,185,102,161,122,139,140,127,142,132,126,143,106,164,90,188,67,242,53,294,47,337"/>
+<area shape="rect" id="Node000004" href="$classCircleCollisionSystem.html" title="Sistema encargado de manejar las colisiones circulares de las entidades." alt="" coords="138,153,302,179"/>
+<area shape="poly" id="edge10_Node000000_Node000004" title=" " alt="" coords="44,337,54,303,69,263,91,222,122,188,141,177,144,181,126,192,96,225,74,265,59,304,50,338"/>
+<area shape="rect" id="Node000005" href="$classDamageSystem.html" title="Sistema encargado de manejar los eventos de da;o." alt="" coords="157,203,283,228"/>
+<area shape="poly" id="edge11_Node000000_Node000005" title=" " alt="" coords="50,337,77,286,98,260,123,237,155,222,157,227,125,242,102,263,82,289,54,339"/>
+<area shape="rect" id="Node000006" href="$classLifeTimeSystem.html" title="Sistema encargado de manejar los tiempos de vida de las entidades." alt="" coords="156,252,284,277"/>
+<area shape="poly" id="edge12_Node000000_Node000006" title=" " alt="" coords="60,338,88,311,123,286,155,273,157,278,125,291,91,315,64,342"/>
+<area shape="rect" id="Node000007" href="$classMovementSystem.html" title="Sistema encargado manejar el movimiento del jugador." alt="" coords="149,301,291,327"/>
+<area shape="poly" id="edge13_Node000000_Node000007" title=" " alt="" coords="88,346,123,335,166,324,167,329,125,341,90,351"/>
+<area shape="rect" id="Node000008" href="$classPowerUpSystem.html" title="Sistema encargado manejar los power ups del juego." alt="" coords="155,351,285,376"/>
+<area shape="poly" id="edge14_Node000000_Node000008" title=" " alt="" coords="90,361,155,361,155,366,90,366"/>
+<area shape="rect" id="Node000009" href="$classRenderSystem.html" title="Sistema encargado renderizar el juego." alt="" coords="161,400,279,425"/>
+<area shape="poly" id="edge15_Node000000_Node000009" title=" " alt="" coords="90,375,125,385,171,397,170,403,123,390,88,380"/>
+<area shape="rect" id="Node000010" href="$classRenderTextSystem.html" title="Sistema encargado renderizar el texto del juego." alt="" coords="148,449,292,475"/>
+<area shape="poly" id="edge16_Node000000_Node000010" title=" " alt="" coords="64,384,91,411,125,434,155,447,153,452,123,439,88,415,60,388"/>
+<area shape="rect" id="Node000011" href="$classScoreSystem.html" title="Sistema encargado de manejar el score." alt="" coords="167,499,273,524"/>
+<area shape="poly" id="edge17_Node000000_Node000011" title=" " alt="" coords="55,387,82,437,102,462,126,484,145,495,167,502,166,507,143,500,122,488,98,466,78,440,50,390"/>
+<area shape="rect" id="Node000012" href="$classScriptSystem.html" title="Sistema encargado de manejar los scripts de lua." alt="" coords="166,548,274,573"/>
+<area shape="poly" id="edge18_Node000000_Node000012" title=" " alt="" coords="50,389,59,422,74,461,96,500,126,533,145,545,167,552,165,557,143,550,122,537,92,503,69,464,54,424,45,390"/>
+<area shape="rect" id="Node000013" href="$classShootEnemySystem.html" title="Sistema encargado manejar las balas de los enemigos." alt="" coords="143,597,297,623"/>
+<area shape="poly" id="edge19_Node000000_Node000013" title=" " alt="" coords="47,389,53,432,67,484,90,537,106,562,126,583,145,595,142,599,122,587,102,565,86,540,62,486,48,433,41,390"/>
+<area shape="rect" id="Node000014" href="$classShootSystem.html" title="Sistema encargado manejar las balas del jugador." alt="" coords="166,647,274,672"/>
+<area shape="poly" id="edge20_Node000000_Node000014" title=" " alt="" coords="45,390,48,441,60,506,71,541,85,574,103,605,126,632,145,645,167,652,165,657,142,650,122,636,99,608,80,576,66,542,55,508,43,442,39,390"/>
+<area shape="rect" id="Node000015" href="$classUISystem.html" title="Sistema encargado manejar los eventos de click." alt="" coords="177,696,263,721"/>
+<area shape="poly" id="edge21_Node000000_Node000015" title=" " alt="" coords="48,389,58,458,75,546,98,628,111,660,126,681,150,697,178,704,176,709,148,702,122,685,107,663,93,630,70,547,53,459,43,390"/>
+</map>

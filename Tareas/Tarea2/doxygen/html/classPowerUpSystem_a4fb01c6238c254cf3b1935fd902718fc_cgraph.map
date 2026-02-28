@@ -1,0 +1,5 @@
+<map id="PowerUpSystem::SubscribeToCollisionEvent" name="PowerUpSystem::SubscribeToCollisionEvent">
+<area shape="rect" id="Node000001" title="funcion encargadad de suscribirse al evento de colision" alt="" coords="5,5,205,45"/>
+<area shape="rect" id="Node000002" href="$classPowerUpSystem.html#a3016d92fe5c4e7ffcb3e107354f24871" title="funcion encargadad de resolver los power ups" alt="" coords="253,13,464,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="205,23,240,23,240,28,205,28"/>
+</map>

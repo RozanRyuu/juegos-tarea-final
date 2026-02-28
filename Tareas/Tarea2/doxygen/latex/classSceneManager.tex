@@ -1,0 +1,118 @@
+\doxysection{Scene\+Manager Class Reference}
+\hypertarget{classSceneManager}{}\label{classSceneManager}\index{SceneManager@{SceneManager}}
+
+
+Clase encargada del manejo de las scenas.  
+
+
+
+
+{\ttfamily \#include $<$Scene\+Manager.\+hpp$>$}
+
+
+
+Collaboration diagram for Scene\+Manager\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=214pt]{classSceneManager__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classSceneManager_a52085e6737c23b491c228e86781af808}\label{classSceneManager_a52085e6737c23b491c228e86781af808} 
+{\bfseries Scene\+Manager} ()
+\begin{DoxyCompactList}\small\item\em Constructor de la clase. \end{DoxyCompactList}\item 
+\Hypertarget{classSceneManager_a2bb376a85d29e85f47753e26c7539229}\label{classSceneManager_a2bb376a85d29e85f47753e26c7539229} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+Scene\+Manager} ()
+\begin{DoxyCompactList}\small\item\em Destructor de la clase. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classSceneManager_a279391561db41cee4500e16e6f528011}{Load\+Scene\+From\+Script}} (const std\+::string \&path, sol\+::state \&lua)
+\begin{DoxyCompactList}\small\item\em Funcion encargada de la carga del archivo de las scenas de lua. \end{DoxyCompactList}\item 
+\Hypertarget{classSceneManager_a504bbba1f30f04ae26dd929b673019c7}\label{classSceneManager_a504bbba1f30f04ae26dd929b673019c7} 
+void {\bfseries Load\+Scene} ()
+\begin{DoxyCompactList}\small\item\em Funcion encargada de la carga del archivo de escena. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classSceneManager_a7b313acb80027734fe4df0fa990c8c01}{Get\+Next\+Scene}} () const
+\begin{DoxyCompactList}\small\item\em Funcion encargada de la carga del retornar la siguiente escena. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classSceneManager_a20bad87a1ddbbc7cb3709f71417fb02c}{Set\+Next\+Scene}} (const std\+::string \&next\+Scene)
+\begin{DoxyCompactList}\small\item\em Funcion encargada de la carga del setear la siguiente escena. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classSceneManager_ac6869e693c2e383aed952bc159bc5b55}{Is\+Scene\+Running}} () const
+\begin{DoxyCompactList}\small\item\em Funcion encargada de la carga notificar si la escena esta corriendo. \end{DoxyCompactList}\item 
+\Hypertarget{classSceneManager_a8e6dbe70e337c5481187a1ff6da72754}\label{classSceneManager_a8e6dbe70e337c5481187a1ff6da72754} 
+void {\bfseries Start\+Scene} ()
+\begin{DoxyCompactList}\small\item\em Funcion encargada iniciar la escena. \end{DoxyCompactList}\item 
+\Hypertarget{classSceneManager_ab0e565e74fa096ccba64a682eb037152}\label{classSceneManager_ab0e565e74fa096ccba64a682eb037152} 
+void {\bfseries Stop\+Scene} ()
+\begin{DoxyCompactList}\small\item\em Funcion encargada de parar una escena. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Clase encargada del manejo de las scenas. 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classSceneManager_a7b313acb80027734fe4df0fa990c8c01}\label{classSceneManager_a7b313acb80027734fe4df0fa990c8c01} 
+\index{SceneManager@{SceneManager}!GetNextScene@{GetNextScene}}
+\index{GetNextScene@{GetNextScene}!SceneManager@{SceneManager}}
+\doxysubsubsection{\texorpdfstring{GetNextScene()}{GetNextScene()}}
+{\footnotesize\ttfamily std\+::string Scene\+Manager\+::\+Get\+Next\+Scene (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Funcion encargada de la carga del retornar la siguiente escena. 
+
+\begin{DoxyReturn}{Returns}
+std\+::string 
+\end{DoxyReturn}
+\Hypertarget{classSceneManager_ac6869e693c2e383aed952bc159bc5b55}\label{classSceneManager_ac6869e693c2e383aed952bc159bc5b55} 
+\index{SceneManager@{SceneManager}!IsSceneRunning@{IsSceneRunning}}
+\index{IsSceneRunning@{IsSceneRunning}!SceneManager@{SceneManager}}
+\doxysubsubsection{\texorpdfstring{IsSceneRunning()}{IsSceneRunning()}}
+{\footnotesize\ttfamily bool Scene\+Manager\+::\+Is\+Scene\+Running (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Funcion encargada de la carga notificar si la escena esta corriendo. 
+
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+\Hypertarget{classSceneManager_a279391561db41cee4500e16e6f528011}\label{classSceneManager_a279391561db41cee4500e16e6f528011} 
+\index{SceneManager@{SceneManager}!LoadSceneFromScript@{LoadSceneFromScript}}
+\index{LoadSceneFromScript@{LoadSceneFromScript}!SceneManager@{SceneManager}}
+\doxysubsubsection{\texorpdfstring{LoadSceneFromScript()}{LoadSceneFromScript()}}
+{\footnotesize\ttfamily void Scene\+Manager\+::\+Load\+Scene\+From\+Script (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{path,  }\item[{sol\+::state \&}]{lua }\end{DoxyParamCaption})}
+
+
+
+Funcion encargada de la carga del archivo de las scenas de lua. 
+
+Funcion encargada de la carga del archivo de las escenas de lua.
+
+
+\begin{DoxyParams}{Parameters}
+{\em const} & std\+::string\& path, \\
+\hline
+{\em sol\+::state\&} & lua \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classSceneManager_a20bad87a1ddbbc7cb3709f71417fb02c}\label{classSceneManager_a20bad87a1ddbbc7cb3709f71417fb02c} 
+\index{SceneManager@{SceneManager}!SetNextScene@{SetNextScene}}
+\index{SetNextScene@{SetNextScene}!SceneManager@{SceneManager}}
+\doxysubsubsection{\texorpdfstring{SetNextScene()}{SetNextScene()}}
+{\footnotesize\ttfamily void Scene\+Manager\+::\+Set\+Next\+Scene (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{next\+Scene }\end{DoxyParamCaption})}
+
+
+
+Funcion encargada de la carga del setear la siguiente escena. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em const} & std\+::string\& next\+Scene \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+src/\+Scene\+Manager/Scene\+Manager.\+hpp\item 
+src/\+Scene\+Manager/Scene\+Manager.\+cpp\end{DoxyCompactItemize}

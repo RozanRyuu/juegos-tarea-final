@@ -1,0 +1,100 @@
+\doxysection{Camera\+Movement\+System Class Reference}
+\hypertarget{classCameraMovementSystem}{}\label{classCameraMovementSystem}\index{CameraMovementSystem@{CameraMovementSystem}}
+
+
+Sistema encargado de manejar el movimiento de la camara.  
+
+
+
+
+{\ttfamily \#include $<$Camera\+Movement\+System.\+hpp$>$}
+
+
+
+Inheritance diagram for Camera\+Movement\+System\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=240pt]{classCameraMovementSystem__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Camera\+Movement\+System\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=240pt]{classCameraMovementSystem__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classCameraMovementSystem_ae5c525852665a9ee6678d624844a7323}{Camera\+Movement\+System}} ()
+\begin{DoxyCompactList}\small\item\em Constructor de la clase. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classCameraMovementSystem_ae5e4097c572c9fa3b6391a4673ee811f}{Update}} (SDL\+\_\+\+Rect \&camera)
+\begin{DoxyCompactList}\small\item\em Fucnion encargada de movimiento de la camara. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classSystem}{System}}}
+\begin{DoxyCompactItemize}
+\item 
+void {\bfseries Add\+Entity\+To\+System} (\mbox{\hyperlink{classEntity}{Entity}} entity)
+\item 
+void {\bfseries Remove\+Entity\+From\+System} (\mbox{\hyperlink{classEntity}{Entity}} entity)
+\item 
+std\+::vector$<$ \mbox{\hyperlink{classEntity}{Entity}} $>$ {\bfseries Get\+System\+Entities} () const
+\item 
+const Signature \& {\bfseries Get\+Component\+Siganture} () const
+\item 
+{\footnotesize template$<$typename TComponent $>$ }\\void {\bfseries Required\+Component} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Sistema encargado de manejar el movimiento de la camara. 
+
+Hereda publicamente de \doxylink{classSystem}{System} \begin{DoxySeeAlso}{See also}
+\doxylink{classSystem}{System} 
+\end{DoxySeeAlso}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classCameraMovementSystem_ae5c525852665a9ee6678d624844a7323}\label{classCameraMovementSystem_ae5c525852665a9ee6678d624844a7323} 
+\index{CameraMovementSystem@{CameraMovementSystem}!CameraMovementSystem@{CameraMovementSystem}}
+\index{CameraMovementSystem@{CameraMovementSystem}!CameraMovementSystem@{CameraMovementSystem}}
+\doxysubsubsection{\texorpdfstring{CameraMovementSystem()}{CameraMovementSystem()}}
+{\footnotesize\ttfamily Camera\+Movement\+System\+::\+Camera\+Movement\+System (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor de la clase. 
+
+Especifica las componentes que necesita tener una entidad para que pueda ser utilizada por el systema 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classCameraMovementSystem_ae5e4097c572c9fa3b6391a4673ee811f}\label{classCameraMovementSystem_ae5e4097c572c9fa3b6391a4673ee811f} 
+\index{CameraMovementSystem@{CameraMovementSystem}!Update@{Update}}
+\index{Update@{Update}!CameraMovementSystem@{CameraMovementSystem}}
+\doxysubsubsection{\texorpdfstring{Update()}{Update()}}
+{\footnotesize\ttfamily void Camera\+Movement\+System\+::\+Update (\begin{DoxyParamCaption}\item[{SDL\+\_\+\+Rect \&}]{camera }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Fucnion encargada de movimiento de la camara. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em SDL\+\_\+\+Rect\&} & camera, consigue las posiciones de la camara \\
+\hline
+\end{DoxyParams}
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classCameraMovementSystem_ae5e4097c572c9fa3b6391a4673ee811f_cgraph}
+\end{center}
+\end{figure}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+src/\+Systems/Camera\+Movement\+System.\+hpp\end{DoxyCompactItemize}

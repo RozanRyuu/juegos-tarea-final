@@ -1,0 +1,5 @@
+<map id="ClickEvent" name="ClickEvent">
+<area shape="rect" id="Node000001" title="Clase de evento especifico para los clicks, este contiene la informacion correcpondiente al evento pa..." alt="" coords="5,119,113,224"/>
+<area shape="rect" id="Node000002" href="$classEvent.html" title="Clase que funciona como una interfaz para que otras puedan heredar de ella." alt="" coords="21,5,97,71"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="62,85,62,118,57,118,57,85"/>
+</map>

@@ -1,0 +1,95 @@
+\doxysection{Render\+Text\+System Class Reference}
+\hypertarget{classRenderTextSystem}{}\label{classRenderTextSystem}\index{RenderTextSystem@{RenderTextSystem}}
+
+
+Sistema encargado renderizar el texto del juego.  
+
+
+
+
+{\ttfamily \#include $<$Render\+Text\+System.\+hpp$>$}
+
+
+
+Inheritance diagram for Render\+Text\+System\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=240pt]{classRenderTextSystem__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Render\+Text\+System\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=240pt]{classRenderTextSystem__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classRenderTextSystem_a2ae7b1c0766f9ed916503c8b0e647d5c}{Render\+Text\+System}} ()
+\begin{DoxyCompactList}\small\item\em Constructor de la clase. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classRenderTextSystem_a2525ec527860e6cb69a91b4b4218d26a}{Update}} (SDL\+\_\+\+Renderer \texorpdfstring{$\ast$}{*}renderer, const std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classAssetManager}{Asset\+Manager}} $>$ \&asset\+Manager)
+\begin{DoxyCompactList}\small\item\em funcion encargada de renderizar los elementos de texto \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classSystem}{System}}}
+\begin{DoxyCompactItemize}
+\item 
+void {\bfseries Add\+Entity\+To\+System} (\mbox{\hyperlink{classEntity}{Entity}} entity)
+\item 
+void {\bfseries Remove\+Entity\+From\+System} (\mbox{\hyperlink{classEntity}{Entity}} entity)
+\item 
+std\+::vector$<$ \mbox{\hyperlink{classEntity}{Entity}} $>$ {\bfseries Get\+System\+Entities} () const
+\item 
+const Signature \& {\bfseries Get\+Component\+Siganture} () const
+\item 
+{\footnotesize template$<$typename TComponent $>$ }\\void {\bfseries Required\+Component} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Sistema encargado renderizar el texto del juego. 
+
+Hereda publicamente de \doxylink{classSystem}{System} \begin{DoxySeeAlso}{See also}
+\doxylink{classSystem}{System} 
+\end{DoxySeeAlso}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classRenderTextSystem_a2ae7b1c0766f9ed916503c8b0e647d5c}\label{classRenderTextSystem_a2ae7b1c0766f9ed916503c8b0e647d5c} 
+\index{RenderTextSystem@{RenderTextSystem}!RenderTextSystem@{RenderTextSystem}}
+\index{RenderTextSystem@{RenderTextSystem}!RenderTextSystem@{RenderTextSystem}}
+\doxysubsubsection{\texorpdfstring{RenderTextSystem()}{RenderTextSystem()}}
+{\footnotesize\ttfamily Render\+Text\+System\+::\+Render\+Text\+System (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor de la clase. 
+
+Especifica las componentes que necesita tener una entidad para que pueda ser utilizada por el sistema 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classRenderTextSystem_a2525ec527860e6cb69a91b4b4218d26a}\label{classRenderTextSystem_a2525ec527860e6cb69a91b4b4218d26a} 
+\index{RenderTextSystem@{RenderTextSystem}!Update@{Update}}
+\index{Update@{Update}!RenderTextSystem@{RenderTextSystem}}
+\doxysubsubsection{\texorpdfstring{Update()}{Update()}}
+{\footnotesize\ttfamily void Render\+Text\+System\+::\+Update (\begin{DoxyParamCaption}\item[{SDL\+\_\+\+Renderer \texorpdfstring{$\ast$}{*}}]{renderer,  }\item[{const std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classAssetManager}{Asset\+Manager}} $>$ \&}]{asset\+Manager }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+funcion encargada de renderizar los elementos de texto 
+
+
+\begin{DoxyParams}{Parameters}
+{\em SDL\+\_\+\+Renderer\texorpdfstring{$\ast$}{*}} & renderer, \\
+\hline
+{\em const} & std\+::unique\+\_\+ptr$<$\+Asset\+Manager$>$\& asset\+Manager \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+src/\+Systems/Render\+Text\+System.\+hpp\end{DoxyCompactItemize}

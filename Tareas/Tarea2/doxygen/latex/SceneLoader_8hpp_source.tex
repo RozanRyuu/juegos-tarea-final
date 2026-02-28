@@ -1,0 +1,50 @@
+\doxysection{Scene\+Loader.\+hpp}
+\hypertarget{SceneLoader_8hpp_source}{}\label{SceneLoader_8hpp_source}\index{src/SceneManager/SceneLoader.hpp@{src/SceneManager/SceneLoader.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ SCENELOADER\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ SCENELOADER\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}SDL2/SDL.h"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}../AssetManager/AssetManager.hpp"{}}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}../ControllerManager/ControllerManager.hpp"{}}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}../ECS/ECS.hpp"{}}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ <memory>}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <sol/sol.hpp>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00016\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classSceneLoader}{SceneLoader}}\ \{}
+\DoxyCodeLine{00017\ \ \ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00018\ }
+\DoxyCodeLine{00026\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ LoadSprites(SDL\_Renderer*\ renderer,\ \textcolor{keyword}{const}\ sol::table\&\ sprites,}
+\DoxyCodeLine{00027\ \ \ \ \ \ \ \ \ \ \ \ \ std::unique\_ptr<AssetManager>\&\ assetManager);}
+\DoxyCodeLine{00028\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ LoadFonts(\textcolor{keyword}{const}\ sol::table\&\ fonts,}
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ \ \ \ \ std::unique\_ptr<AssetManager>\&\ assetManager);}
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00044\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ LoadKeys(\textcolor{keyword}{const}\ sol::table\&\ keys,\ }
+\DoxyCodeLine{00045\ \ \ \ \ \ \ \ \ \ \ \ \ std::unique\_ptr<ControllerManager>\&\ controllerManager);}
+\DoxyCodeLine{00046\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00053\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ LoadButtons(\textcolor{keyword}{const}\ sol::table\&\ buttons,\ }
+\DoxyCodeLine{00054\ \ \ \ \ \ \ \ \ \ \ \ \ std::unique\_ptr<ControllerManager>\&\ controllerManager);}
+\DoxyCodeLine{00055\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00056\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00063\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ LoadEntities(sol::state\&\ lua,\ \textcolor{keyword}{const}\ sol::table\&\ entities,}
+\DoxyCodeLine{00064\ \ \ \ \ \ \ \ \ \ \ \ \ std::unique\_ptr<Registry>\&\ registry);}
+\DoxyCodeLine{00065\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00066\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00067\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00071\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classSceneLoader_a3b259dbd31c787f0cd7a6b63bd3cd200}{SceneLoader}}();}
+\DoxyCodeLine{00072\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00076\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classSceneLoader_afc074d4a248b09c0795754af0d90d43c}{\string~SceneLoader}}();}
+\DoxyCodeLine{00077\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00087\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSceneLoader_aea760503e4e9e888cdc98c269d2bcdf5}{LoadScene}}(\textcolor{keyword}{const}\ std::string\&\ scenePath,\ sol::state\&\ lua,}
+\DoxyCodeLine{00088\ \ \ \ \ \ \ \ \ \ \ \ \ std::unique\_ptr<AssetManager>\&\ assetManager,}
+\DoxyCodeLine{00089\ \ \ \ \ \ \ \ \ \ \ \ \ std::unique\_ptr<ControllerManager>\&\ controllerManager,}
+\DoxyCodeLine{00090\ \ \ \ \ \ \ \ \ \ \ \ \ std::unique\_ptr<Registry>\&\ registry,\ SDL\_Renderer*\ renderer);}
+\DoxyCodeLine{00091\ \};}
+\DoxyCodeLine{00092\ }
+\DoxyCodeLine{00093\ \textcolor{preprocessor}{\#endif\ \ }\textcolor{comment}{//\ \ SCENELOADER\_HPP}}
+
+\end{DoxyCode}

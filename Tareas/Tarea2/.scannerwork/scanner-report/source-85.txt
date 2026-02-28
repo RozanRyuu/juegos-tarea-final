@@ -1,0 +1,426 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<results version="2">
+    <cppcheck version="2.13.0"/>
+    <errors>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;SDL2/SDL.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;SDL2/SDL.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/AssetManager/AssetManager.hpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;SDL2/SDL_ttf.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;SDL2/SDL_ttf.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/AssetManager/AssetManager.hpp" line="5" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;map&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;map&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/AssetManager/AssetManager.hpp" line="7" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/AssetManager/AssetManager.hpp" line="8" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;SDL2/SDL_image.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;SDL2/SDL_image.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/AssetManager/AssetManager.cpp" line="3" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/AssetManager/AssetManager.cpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;SDL2/SDL.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;SDL2/SDL.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/ControllerManager/ControllerManager.hpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;map&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;map&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/ControllerManager/ControllerManager.hpp" line="6" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/ControllerManager/ControllerManager.hpp" line="7" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;tuple&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;tuple&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/ControllerManager/ControllerManager.hpp" line="8" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/ControllerManager/ControllerManager.cpp" line="3" column="0"/>
+        </error>
+        <error id="uninitMemberVar" severity="warning" msg="Member variable &apos;ControllerManager::mousePosX&apos; is not initialized in the constructor." verbose="Member variable &apos;ControllerManager::mousePosX&apos; is not initialized in the constructor. Member variables of native types, pointers, or references are left uninitialized when the class is instantiated. That may cause bugs or undefined behavior." cwe="398" file0="src/ControllerManager/ControllerManager.cpp">
+            <location file="src/ControllerManager/ControllerManager.cpp" line="8" column="20"/>
+            <symbol>ControllerManager::mousePosX</symbol>
+        </error>
+        <error id="uninitMemberVar" severity="warning" msg="Member variable &apos;ControllerManager::mousePosY&apos; is not initialized in the constructor." verbose="Member variable &apos;ControllerManager::mousePosY&apos; is not initialized in the constructor. Member variables of native types, pointers, or references are left uninitialized when the class is instantiated. That may cause bugs or undefined behavior." cwe="398" file0="src/ControllerManager/ControllerManager.cpp">
+            <location file="src/ControllerManager/ControllerManager.cpp" line="8" column="20"/>
+            <symbol>ControllerManager::mousePosY</symbol>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;vector&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;vector&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/ECS/ECS.hpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;memory&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;memory&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/ECS/ECS.hpp" line="5" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;bitset&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;bitset&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/ECS/ECS.hpp" line="6" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;unordered_map&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;unordered_map&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/ECS/ECS.hpp" line="7" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;set&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;set&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/ECS/ECS.hpp" line="8" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;typeindex&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;typeindex&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/ECS/ECS.hpp" line="9" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;deque&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;deque&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/ECS/ECS.hpp" line="10" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/ECS/ECS.hpp" line="11" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;cstddef&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;cstddef&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/ECS/ECS.hpp" line="12" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;vector&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;vector&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Utilis/Pool.hpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;algorithm&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;algorithm&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/ECS/ECS.cpp" line="3" column="0"/>
+        </error>
+        <error id="uninitMemberVar" severity="warning" msg="Member variable &apos;Entity::registry&apos; is not initialized in the constructor." verbose="Member variable &apos;Entity::registry&apos; is not initialized in the constructor. Member variables of native types, pointers, or references are left uninitialized when the class is instantiated. That may cause bugs or undefined behavior." cwe="398" file0="src/ECS/ECS.cpp">
+            <location file="src/ECS/ECS.hpp" line="38" column="9"/>
+            <symbol>Entity::registry</symbol>
+        </error>
+        <error id="noExplicitConstructor" severity="style" msg="Class &apos;Pool&apos; has a constructor with 1 argument that is not explicit." verbose="Class &apos;Pool&apos; has a constructor with 1 argument that is not explicit. Such, so called &quot;Converting constructors&quot;, should in general be explicit for type safety reasons as that prevents unintended implicit conversions." cwe="398" file0="src/ECS/ECS.cpp">
+            <location file="src/Utilis/Pool.hpp" line="29" column="9"/>
+            <symbol>Pool</symbol>
+        </error>
+        <error id="noExplicitConstructor" severity="style" msg="Class &apos;Entity&apos; has a constructor with 1 argument that is not explicit." verbose="Class &apos;Entity&apos; has a constructor with 1 argument that is not explicit. Such, so called &quot;Converting constructors&quot;, should in general be explicit for type safety reasons as that prevents unintended implicit conversions." cwe="398" file0="src/ECS/ECS.cpp">
+            <location file="src/ECS/ECS.hpp" line="38" column="9"/>
+            <symbol>Entity</symbol>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;SDL2/SDL_mixer.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;SDL2/SDL_mixer.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Game/Game.hpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;SDL2/SDL.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;SDL2/SDL.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Game/Game.hpp" line="5" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;SDL2/SDL_image.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;SDL2/SDL_image.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Game/Game.hpp" line="6" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;SDL2/SDL_ttf.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;SDL2/SDL_ttf.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Game/Game.hpp" line="7" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;memory&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;memory&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Game/Game.hpp" line="8" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;sol/sol.hpp&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;sol/sol.hpp&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Game/Game.hpp" line="9" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;functional&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;functional&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/EventManager/EventManager.hpp" line="5" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;list&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;list&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/EventManager/EventManager.hpp" line="6" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;map&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;map&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/EventManager/EventManager.hpp" line="7" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;memory&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;memory&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/EventManager/EventManager.hpp" line="8" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/EventManager/EventManager.hpp" line="9" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;typeindex&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;typeindex&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/EventManager/EventManager.hpp" line="10" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;map&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;map&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/SceneManager/SceneManager.hpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;memory&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;memory&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/SceneManager/SceneManager.hpp" line="5" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;sol/sol.hpp&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;sol/sol.hpp&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/SceneManager/SceneManager.hpp" line="6" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/SceneManager/SceneManager.hpp" line="7" column="0"/>
+        </error>
+        <error id="missingInclude" severity="information" msg="Include file: &quot;SDL2/SDL.h&quot; not found." verbose="Include file: &quot;SDL2/SDL.h&quot; not found.">
+            <location file="src/SceneManager/SceneLoader.hpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;memory&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;memory&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/SceneManager/SceneLoader.hpp" line="9" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;sol/sol.hpp&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;sol/sol.hpp&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/SceneManager/SceneLoader.hpp" line="10" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/SceneManager/SceneLoader.hpp" line="11" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;SDL2/SDL.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;SDL2/SDL.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/RenderSystem.hpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;SDL2/SDL.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;SDL2/SDL.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Components/SpriteComponent.hpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Components/SpriteComponent.hpp" line="6" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;glm/glm.hpp&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;glm/glm.hpp&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Components/TrasnformComponent.hpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;memory&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;memory&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/ScriptSystem.hpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;sol/sol.hpp&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;sol/sol.hpp&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/ScriptSystem.hpp" line="5" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;sol/sol.hpp&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;sol/sol.hpp&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Components/ScriptComponent.hpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Binding/LuaBinding.hpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;glm/glm.hpp&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;glm/glm.hpp&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Components/RigidBodyComponent.hpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;glm/glm.hpp&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;glm/glm.hpp&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Components/BoxColliderComponent.hpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Components/TagComponent.hpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;SDL2/SDL.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;SDL2/SDL.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/AnimationSystem.hpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;SDL2/SDL.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;SDL2/SDL.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Components/AnimationComponent.hpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;memory&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;memory&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/DamageSystem.hpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/DamageSystem.hpp" line="5" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/CircleCollisionSystem.hpp" line="10" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;memory&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;memory&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/CircleCollisionSystem.hpp" line="11" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;SDL2/SDL.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;SDL2/SDL.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/RenderTextSystem.hpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;SDL2/SDL_ttf.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;SDL2/SDL_ttf.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/RenderTextSystem.hpp" line="5" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;memory&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;memory&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/RenderTextSystem.hpp" line="7" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;SDL2/SDL.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;SDL2/SDL.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Components/TextComponent.hpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Components/TextComponent.hpp" line="6" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;SDL2/SDL.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;SDL2/SDL.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/UISystem.hpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;memory&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;memory&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/UISystem.hpp" line="6" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/UISystem.hpp" line="7" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/UISystem.hpp" line="8" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;SDL2/SDL.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;SDL2/SDL.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/CameraMovementSystem.hpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/BoxCollisionSystem.hpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;SDL2/SDL.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;SDL2/SDL.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/ShootSystem.hpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;memory&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;memory&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/ShootSystem.hpp" line="6" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/ShootSystem.hpp" line="7" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/ShootSystem.hpp" line="8" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;chrono&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;chrono&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/ShootSystem.hpp" line="9" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;glm/glm.hpp&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;glm/glm.hpp&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/ShootSystem.hpp" line="10" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;chrono&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;chrono&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Components/ShootingComponent.hpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;SDL2/SDL.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;SDL2/SDL.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/ShootEnemySystem.hpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;memory&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;memory&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/ShootEnemySystem.hpp" line="5" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/ShootEnemySystem.hpp" line="6" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/ShootEnemySystem.hpp" line="7" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;chrono&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;chrono&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/ShootEnemySystem.hpp" line="8" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;glm/glm.hpp&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;glm/glm.hpp&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/ShootEnemySystem.hpp" line="9" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/ScoreSystem.hpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Systems/PowerUpSystem.hpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Game/Game.cpp" line="22" column="0"/>
+        </error>
+        <error id="uninitMemberVarPrivate" severity="warning" msg="Member variable &apos;Game::backgroundMusic&apos; is not initialized in the constructor." verbose="Member variable &apos;Game::backgroundMusic&apos; is not initialized in the constructor. Member variables of native types, pointers, or references are left uninitialized when the class is instantiated. That may cause bugs or undefined behavior." cwe="398" file0="src/Game/Game.cpp">
+            <location file="src/Game/Game.cpp" line="27" column="7"/>
+            <symbol>Game::backgroundMusic</symbol>
+        </error>
+        <error id="useInitializationList" severity="performance" msg="Variable &apos;registry&apos; is assigned in constructor body. Consider performing initialization in initialization list." verbose="When an object of a class is created, the constructors of all member variables are called consecutively in the order the variables are declared, even if you don&apos;t explicitly write them to the initialization list. You could avoid assigning &apos;registry&apos; a value by passing the value to the constructor in the initialization list." cwe="398" file0="src/Game/Game.cpp">
+            <location file="src/Game/Game.cpp" line="29" column="5"/>
+            <symbol>registry</symbol>
+        </error>
+        <error id="useInitializationList" severity="performance" msg="Variable &apos;assetManager&apos; is assigned in constructor body. Consider performing initialization in initialization list." verbose="When an object of a class is created, the constructors of all member variables are called consecutively in the order the variables are declared, even if you don&apos;t explicitly write them to the initialization list. You could avoid assigning &apos;assetManager&apos; a value by passing the value to the constructor in the initialization list." cwe="398" file0="src/Game/Game.cpp">
+            <location file="src/Game/Game.cpp" line="30" column="5"/>
+            <symbol>assetManager</symbol>
+        </error>
+        <error id="useInitializationList" severity="performance" msg="Variable &apos;eventManager&apos; is assigned in constructor body. Consider performing initialization in initialization list." verbose="When an object of a class is created, the constructors of all member variables are called consecutively in the order the variables are declared, even if you don&apos;t explicitly write them to the initialization list. You could avoid assigning &apos;eventManager&apos; a value by passing the value to the constructor in the initialization list." cwe="398" file0="src/Game/Game.cpp">
+            <location file="src/Game/Game.cpp" line="31" column="5"/>
+            <symbol>eventManager</symbol>
+        </error>
+        <error id="useInitializationList" severity="performance" msg="Variable &apos;controllerManager&apos; is assigned in constructor body. Consider performing initialization in initialization list." verbose="When an object of a class is created, the constructors of all member variables are called consecutively in the order the variables are declared, even if you don&apos;t explicitly write them to the initialization list. You could avoid assigning &apos;controllerManager&apos; a value by passing the value to the constructor in the initialization list." cwe="398" file0="src/Game/Game.cpp">
+            <location file="src/Game/Game.cpp" line="32" column="5"/>
+            <symbol>controllerManager</symbol>
+        </error>
+        <error id="useInitializationList" severity="performance" msg="Variable &apos;sceneManager&apos; is assigned in constructor body. Consider performing initialization in initialization list." verbose="When an object of a class is created, the constructors of all member variables are called consecutively in the order the variables are declared, even if you don&apos;t explicitly write them to the initialization list. You could avoid assigning &apos;sceneManager&apos; a value by passing the value to the constructor in the initialization list." cwe="398" file0="src/Game/Game.cpp">
+            <location file="src/Game/Game.cpp" line="33" column="5"/>
+            <symbol>sceneManager</symbol>
+        </error>
+        <error id="noExplicitConstructor" severity="style" msg="Class &apos;ClickEvent&apos; has a constructor with 1 argument that is not explicit." verbose="Class &apos;ClickEvent&apos; has a constructor with 1 argument that is not explicit. Such, so called &quot;Converting constructors&quot;, should in general be explicit for type safety reasons as that prevents unintended implicit conversions." cwe="398" file0="src/Game/Game.cpp">
+            <location file="src/Events/ClickEvent.hpp" line="25" column="9"/>
+            <symbol>ClickEvent</symbol>
+        </error>
+        <error id="noExplicitConstructor" severity="style" msg="Class &apos;ShootEvent&apos; has a constructor with 1 argument that is not explicit." verbose="Class &apos;ShootEvent&apos; has a constructor with 1 argument that is not explicit. Such, so called &quot;Converting constructors&quot;, should in general be explicit for type safety reasons as that prevents unintended implicit conversions." cwe="398" file0="src/Game/Game.cpp">
+            <location file="src/Events/ShootEvent.hpp" line="22" column="9"/>
+            <symbol>ShootEvent</symbol>
+        </error>
+        <error id="noExplicitConstructor" severity="style" msg="Struct &apos;SpriteComponent&apos; has a constructor with 1 argument that is not explicit." verbose="Struct &apos;SpriteComponent&apos; has a constructor with 1 argument that is not explicit. Such, so called &quot;Converting constructors&quot;, should in general be explicit for type safety reasons as that prevents unintended implicit conversions." cwe="398" file0="src/Game/Game.cpp">
+            <location file="src/Components/SpriteComponent.hpp" line="26" column="5"/>
+            <symbol>SpriteComponent</symbol>
+        </error>
+        <error id="noExplicitConstructor" severity="style" msg="Struct &apos;TransformComponent&apos; has a constructor with 1 argument that is not explicit." verbose="Struct &apos;TransformComponent&apos; has a constructor with 1 argument that is not explicit. Such, so called &quot;Converting constructors&quot;, should in general be explicit for type safety reasons as that prevents unintended implicit conversions." cwe="398" file0="src/Game/Game.cpp">
+            <location file="src/Components/TrasnformComponent.hpp" line="23" column="5"/>
+            <symbol>TransformComponent</symbol>
+        </error>
+        <error id="noExplicitConstructor" severity="style" msg="Struct &apos;ScriptComponent&apos; has a constructor with 1 argument that is not explicit." verbose="Struct &apos;ScriptComponent&apos; has a constructor with 1 argument that is not explicit. Such, so called &quot;Converting constructors&quot;, should in general be explicit for type safety reasons as that prevents unintended implicit conversions." cwe="398" file0="src/Game/Game.cpp">
+            <location file="src/Components/ScriptComponent.hpp" line="21" column="5"/>
+            <symbol>ScriptComponent</symbol>
+        </error>
+        <error id="noExplicitConstructor" severity="style" msg="Struct &apos;RigidBodyComponent&apos; has a constructor with 1 argument that is not explicit." verbose="Struct &apos;RigidBodyComponent&apos; has a constructor with 1 argument that is not explicit. Such, so called &quot;Converting constructors&quot;, should in general be explicit for type safety reasons as that prevents unintended implicit conversions." cwe="398" file0="src/Game/Game.cpp">
+            <location file="src/Components/RigidBodyComponent.hpp" line="18" column="5"/>
+            <symbol>RigidBodyComponent</symbol>
+        </error>
+        <error id="noExplicitConstructor" severity="style" msg="Struct &apos;BoxColliderComponent&apos; has a constructor with 1 argument that is not explicit." verbose="Struct &apos;BoxColliderComponent&apos; has a constructor with 1 argument that is not explicit. Such, so called &quot;Converting constructors&quot;, should in general be explicit for type safety reasons as that prevents unintended implicit conversions." cwe="398" file0="src/Game/Game.cpp">
+            <location file="src/Components/BoxColliderComponent.hpp" line="20" column="5"/>
+            <symbol>BoxColliderComponent</symbol>
+        </error>
+        <error id="noExplicitConstructor" severity="style" msg="Struct &apos;TagComponent&apos; has a constructor with 1 argument that is not explicit." verbose="Struct &apos;TagComponent&apos; has a constructor with 1 argument that is not explicit. Such, so called &quot;Converting constructors&quot;, should in general be explicit for type safety reasons as that prevents unintended implicit conversions." cwe="398" file0="src/Game/Game.cpp">
+            <location file="src/Components/TagComponent.hpp" line="18" column="5"/>
+            <symbol>TagComponent</symbol>
+        </error>
+        <error id="noExplicitConstructor" severity="style" msg="Struct &apos;AnimationComponent&apos; has a constructor with 1 argument that is not explicit." verbose="Struct &apos;AnimationComponent&apos; has a constructor with 1 argument that is not explicit. Such, so called &quot;Converting constructors&quot;, should in general be explicit for type safety reasons as that prevents unintended implicit conversions." cwe="398" file0="src/Game/Game.cpp">
+            <location file="src/Components/AnimationComponent.hpp" line="22" column="5"/>
+            <symbol>AnimationComponent</symbol>
+        </error>
+        <error id="noExplicitConstructor" severity="style" msg="Struct &apos;CircleColliderComponent&apos; has a constructor with 1 argument that is not explicit." verbose="Struct &apos;CircleColliderComponent&apos; has a constructor with 1 argument that is not explicit. Such, so called &quot;Converting constructors&quot;, should in general be explicit for type safety reasons as that prevents unintended implicit conversions." cwe="398" file0="src/Game/Game.cpp">
+            <location file="src/Components/CircleColliderComponent.hpp" line="19" column="5"/>
+            <symbol>CircleColliderComponent</symbol>
+        </error>
+        <error id="noExplicitConstructor" severity="style" msg="Struct &apos;LifeCountComponent&apos; has a constructor with 1 argument that is not explicit." verbose="Struct &apos;LifeCountComponent&apos; has a constructor with 1 argument that is not explicit. Such, so called &quot;Converting constructors&quot;, should in general be explicit for type safety reasons as that prevents unintended implicit conversions." cwe="398" file0="src/Game/Game.cpp">
+            <location file="src/Components/LifeCountComponent.hpp" line="16" column="5"/>
+            <symbol>LifeCountComponent</symbol>
+        </error>
+        <error id="noExplicitConstructor" severity="style" msg="Struct &apos;TextComponent&apos; has a constructor with 1 argument that is not explicit." verbose="Struct &apos;TextComponent&apos; has a constructor with 1 argument that is not explicit. Such, so called &quot;Converting constructors&quot;, should in general be explicit for type safety reasons as that prevents unintended implicit conversions." cwe="398" file0="src/Game/Game.cpp">
+            <location file="src/Components/TextComponent.hpp" line="28" column="5"/>
+            <symbol>TextComponent</symbol>
+        </error>
+        <error id="noExplicitConstructor" severity="style" msg="Struct &apos;ShootingComponent&apos; has a constructor with 1 argument that is not explicit." verbose="Struct &apos;ShootingComponent&apos; has a constructor with 1 argument that is not explicit. Such, so called &quot;Converting constructors&quot;, should in general be explicit for type safety reasons as that prevents unintended implicit conversions." cwe="398" file0="src/Game/Game.cpp">
+            <location file="src/Components/ShootingComponent.hpp" line="21" column="5"/>
+            <symbol>ShootingComponent</symbol>
+        </error>
+        <error id="noExplicitConstructor" severity="style" msg="Struct &apos;LifeTimeComponent&apos; has a constructor with 1 argument that is not explicit." verbose="Struct &apos;LifeTimeComponent&apos; has a constructor with 1 argument that is not explicit. Such, so called &quot;Converting constructors&quot;, should in general be explicit for type safety reasons as that prevents unintended implicit conversions." cwe="398" file0="src/Game/Game.cpp">
+            <location file="src/Components/LifeTimeComponent.hpp" line="16" column="5"/>
+            <symbol>LifeTimeComponent</symbol>
+        </error>
+        <error id="constParameterReference" severity="style" msg="Parameter &apos;camera&apos; can be declared as reference to const" verbose="Parameter &apos;camera&apos; can be declared as reference to const" cwe="398" file0="src/Game/Game.cpp">
+            <location file="src/Systems/RenderSystem.hpp" line="41" column="55" info="Parameter &apos;camera&apos; can be declared as reference to const"/>
+            <symbol>camera</symbol>
+        </error>
+        <error id="constParameterCallback" severity="style" msg="Parameter &apos;e&apos; can be declared as reference to const. However it seems that &apos;OnClickEvent&apos; is a callback function, if &apos;e&apos; is declared with const you might also need to cast function pointer(s)." verbose="Parameter &apos;e&apos; can be declared as reference to const. However it seems that &apos;OnClickEvent&apos; is a callback function, if &apos;e&apos; is declared with const you might also need to cast function pointer(s)." cwe="398" file0="src/Game/Game.cpp">
+            <location file="src/Systems/UISystem.hpp" line="51" column="39" info="Parameter &apos;e&apos; can be declared as reference to const"/>
+            <location file="src/Systems/UISystem.hpp" line="44" column="25" info="You might need to cast the function pointer here"/>
+            <symbol>e</symbol>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/Main.cpp" line="1" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/SceneManager/SceneLoader.cpp" line="3" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;glm/glm.hpp&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;glm/glm.hpp&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/SceneManager/SceneLoader.cpp" line="4" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;sol/sol.hpp&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;sol/sol.hpp&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/SceneManager/SceneLoader.cpp" line="5" column="0"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="src/SceneManager/SceneManager.cpp" line="3" column="0"/>
+        </error>
+        <error id="shadowVariable" severity="style" msg="Local variable &apos;scenes&apos; shadows outer variable" verbose="Local variable &apos;scenes&apos; shadows outer variable" cwe="398" file0="src/SceneManager/SceneManager.cpp">
+            <location file="src/SceneManager/SceneManager.cpp" line="29" column="16" info="Shadow variable"/>
+            <location file="src/SceneManager/SceneManager.hpp" line="16" column="44" info="Shadowed declaration"/>
+            <symbol>scenes</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;IsMouseButtonDown&apos; is never used." verbose="The function &apos;IsMouseButtonDown&apos; is never used." cwe="561">
+            <location file="src/ControllerManager/ControllerManager.cpp" line="109" column="0"/>
+            <symbol>IsMouseButtonDown</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;GetMousePosition&apos; is never used." verbose="The function &apos;GetMousePosition&apos; is never used." cwe="561">
+            <location file="src/ControllerManager/ControllerManager.cpp" line="132" column="0"/>
+            <symbol>GetMousePosition</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;Clear&apos; is never used." verbose="The function &apos;Clear&apos; is never used." cwe="561">
+            <location file="src/ControllerManager/ControllerManager.cpp" line="22" column="0"/>
+            <symbol>Clear</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;RemoveSystem&apos; is never used." verbose="The function &apos;RemoveSystem&apos; is never used." cwe="561">
+            <location file="src/ECS/ECS.hpp" line="206" column="0"/>
+            <symbol>RemoveSystem</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;HasSystem&apos; is never used." verbose="The function &apos;HasSystem&apos; is never used." cwe="561">
+            <location file="src/ECS/ECS.hpp" line="212" column="0"/>
+            <symbol>HasSystem</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;GetNextScene&apos; is never used." verbose="The function &apos;GetNextScene&apos; is never used." cwe="561">
+            <location file="src/SceneManager/SceneManager.cpp" line="63" column="0"/>
+            <symbol>GetNextScene</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;IsEmpty&apos; is never used." verbose="The function &apos;IsEmpty&apos; is never used." cwe="561">
+            <location file="src/Utilis/Pool.hpp" line="40" column="0"/>
+            <symbol>IsEmpty</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;Add&apos; is never used." verbose="The function &apos;Add&apos; is never used." cwe="561">
+            <location file="src/Utilis/Pool.hpp" line="63" column="0"/>
+            <symbol>Add</symbol>
+        </error>
+        <error id="checkersReport" severity="information" msg="Active checkers: 161/592 (use --checkers-report=&lt;filename&gt; to see details)" verbose="Active checkers: 161/592 (use --checkers-report=&lt;filename&gt; to see details)"/>
+    </errors>
+</results>

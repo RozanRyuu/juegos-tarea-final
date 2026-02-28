@@ -1,0 +1,77 @@
+\doxysection{Event\+Callback\texorpdfstring{$<$}{<} TOwner, TEvent \texorpdfstring{$>$}{>} Class Template Reference}
+\hypertarget{classEventCallback}{}\label{classEventCallback}\index{EventCallback$<$ TOwner, TEvent $>$@{EventCallback$<$ TOwner, TEvent $>$}}
+
+
+Clase encargada del manejo de los callbacks.  
+
+
+
+
+{\ttfamily \#include $<$Event\+Manager.\+hpp$>$}
+
+
+
+Inheritance diagram for Event\+Callback\texorpdfstring{$<$}{<} TOwner, TEvent \texorpdfstring{$>$}{>}\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=212pt]{classEventCallback__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Event\+Callback\texorpdfstring{$<$}{<} TOwner, TEvent \texorpdfstring{$>$}{>}\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=212pt]{classEventCallback__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classEventCallback_a0d88378ef373f7220b2a520594ded925}{Event\+Callback}} (TOwner \texorpdfstring{$\ast$}{*}owner\+Instance, Callback\+Function callback\+Function)
+\begin{DoxyCompactList}\small\item\em Constructor de la clase. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classIEventCallback}{IEvent\+Callback}}}
+\begin{DoxyCompactItemize}
+\item 
+virtual \mbox{\hyperlink{classIEventCallback_acddf3ef68be83a7624d7618ce5ea88ea}{\texorpdfstring{$\sim$}{\string~}\+IEvent\+Callback}} ()=default
+\begin{DoxyCompactList}\small\item\em Destructor virtual de la clase. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classIEventCallback_a7f7d2dcfc7092cd3ef3a2928b4de547e}{Execute}} (\mbox{\hyperlink{classEvent}{Event}} \&e)
+\begin{DoxyCompactList}\small\item\em Funcion que ejecuta la funcion callback. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\subsubsection*{template$<$typename TOwner, typename TEvent$>$\newline
+class Event\+Callback$<$ TOwner, TEvent $>$}
+Clase encargada del manejo de los callbacks. 
+
+hereda de \doxylink{classIEventCallback}{IEvent\+Callback} \begin{DoxySeeAlso}{See also}
+\doxylink{classIEventCallback}{IEvent\+Callback} 
+\end{DoxySeeAlso}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classEventCallback_a0d88378ef373f7220b2a520594ded925}\label{classEventCallback_a0d88378ef373f7220b2a520594ded925} 
+\index{EventCallback$<$ TOwner, TEvent $>$@{EventCallback$<$ TOwner, TEvent $>$}!EventCallback@{EventCallback}}
+\index{EventCallback@{EventCallback}!EventCallback$<$ TOwner, TEvent $>$@{EventCallback$<$ TOwner, TEvent $>$}}
+\doxysubsubsection{\texorpdfstring{EventCallback()}{EventCallback()}}
+{\footnotesize\ttfamily template$<$typename TOwner , typename TEvent $>$ \\
+\mbox{\hyperlink{classEventCallback}{Event\+Callback}}$<$ TOwner, TEvent $>$\mbox{\hyperlink{classEventCallback}{\+::\+Event\+Callback}} (\begin{DoxyParamCaption}\item[{TOwner \texorpdfstring{$\ast$}{*}}]{owner\+Instance,  }\item[{Callback\+Function}]{callback\+Function }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor de la clase. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em TOwner\texorpdfstring{$\ast$}{*}} & owner\+Instance, \\
+\hline
+{\em Callback\+Function} & callback\+Function \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+src/\+Event\+Manager/Event\+Manager.\+hpp\end{DoxyCompactItemize}

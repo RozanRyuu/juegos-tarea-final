@@ -1,0 +1,5 @@
+<map id="UISystem::SubscribeToClickEvent" name="UISystem::SubscribeToClickEvent">
+<area shape="rect" id="Node000001" title="funcion encargadad de suscribirse al evento de click" alt="" coords="5,5,208,45"/>
+<area shape="rect" id="Node000002" href="$classUISystem.html#acb417d3dd7c5e3d27544dbb39eb41ac9" title="funcion que ejecuta el onclick especifico de cada entidad que lo posea" alt="" coords="256,13,436,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="208,23,242,23,242,28,208,28"/>
+</map>

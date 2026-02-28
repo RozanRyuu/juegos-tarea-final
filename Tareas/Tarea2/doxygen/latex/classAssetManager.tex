@@ -1,0 +1,126 @@
+\doxysection{Asset\+Manager Class Reference}
+\hypertarget{classAssetManager}{}\label{classAssetManager}\index{AssetManager@{AssetManager}}
+
+
+Clase encargada de manejar los assets de los juegos.  
+
+
+
+
+{\ttfamily \#include $<$Asset\+Manager.\+hpp$>$}
+
+
+
+Collaboration diagram for Asset\+Manager\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=187pt]{classAssetManager__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classAssetManager_a750ae7b39b633fbb6594443aa3ca704b}\label{classAssetManager_a750ae7b39b633fbb6594443aa3ca704b} 
+{\bfseries Asset\+Manager} ()
+\begin{DoxyCompactList}\small\item\em Constructor de la clase. \end{DoxyCompactList}\item 
+\Hypertarget{classAssetManager_a9c89817cbf3516f1451c116e89f47d30}\label{classAssetManager_a9c89817cbf3516f1451c116e89f47d30} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+Asset\+Manager} ()
+\begin{DoxyCompactList}\small\item\em Destructor de la clase. \end{DoxyCompactList}\item 
+\Hypertarget{classAssetManager_a069acc7f6b59d27b5d7cac6aed4e71f0}\label{classAssetManager_a069acc7f6b59d27b5d7cac6aed4e71f0} 
+void {\bfseries Clear\+Assets} ()
+\begin{DoxyCompactList}\small\item\em funcion encargada de limpiar todos los assets \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classAssetManager_ad909ea7e8e389bfb69f1fc9878810555}{Add\+Texture}} (SDL\+\_\+\+Renderer \texorpdfstring{$\ast$}{*}renderer, const std\+::string \&texture\+Id, const std\+::string \&file\+Path)
+\begin{DoxyCompactList}\small\item\em funcion encargada de agregar nuevas texturas \end{DoxyCompactList}\item 
+SDL\+\_\+\+Texture \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classAssetManager_a0a9408d3736292bdac9fa462e050f345}{Get\+Texture}} (const std\+::string \&texture\+Id)
+\begin{DoxyCompactList}\small\item\em funcion encargada de retornar una textura \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classAssetManager_ae694ffbdab1886410889911610c2270e}{Add\+Font}} (const std\+::string \&font\+Id, const std\+::string \&file\+Path, int font\+Size)
+\begin{DoxyCompactList}\small\item\em funcion encargada de agregar una nueva fuente \end{DoxyCompactList}\item 
+TTF\+\_\+\+Font \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classAssetManager_ac881286653fbb7dcf7b521ebdbb61e16}{Get\+Font}} (const std\+::string \&font\+Id)
+\begin{DoxyCompactList}\small\item\em funcion encargada de retornar una fuente \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Clase encargada de manejar los assets de los juegos. 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classAssetManager_ae694ffbdab1886410889911610c2270e}\label{classAssetManager_ae694ffbdab1886410889911610c2270e} 
+\index{AssetManager@{AssetManager}!AddFont@{AddFont}}
+\index{AddFont@{AddFont}!AssetManager@{AssetManager}}
+\doxysubsubsection{\texorpdfstring{AddFont()}{AddFont()}}
+{\footnotesize\ttfamily void Asset\+Manager\+::\+Add\+Font (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{font\+Id,  }\item[{const std\+::string \&}]{file\+Path,  }\item[{int}]{font\+Size }\end{DoxyParamCaption})}
+
+
+
+funcion encargada de agregar una nueva fuente 
+
+
+\begin{DoxyParams}{Parameters}
+{\em const} & std\+::string\& font\+Id, \\
+\hline
+{\em const} & std\+::string\& file\+Path, \\
+\hline
+{\em int} & font\+Size \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classAssetManager_ad909ea7e8e389bfb69f1fc9878810555}\label{classAssetManager_ad909ea7e8e389bfb69f1fc9878810555} 
+\index{AssetManager@{AssetManager}!AddTexture@{AddTexture}}
+\index{AddTexture@{AddTexture}!AssetManager@{AssetManager}}
+\doxysubsubsection{\texorpdfstring{AddTexture()}{AddTexture()}}
+{\footnotesize\ttfamily void Asset\+Manager\+::\+Add\+Texture (\begin{DoxyParamCaption}\item[{SDL\+\_\+\+Renderer \texorpdfstring{$\ast$}{*}}]{renderer,  }\item[{const std\+::string \&}]{texture\+Id,  }\item[{const std\+::string \&}]{file\+Path }\end{DoxyParamCaption})}
+
+
+
+funcion encargada de agregar nuevas texturas 
+
+
+\begin{DoxyParams}{Parameters}
+{\em SDL\+\_\+\+Renderer\texorpdfstring{$\ast$}{*}} & renderer \\
+\hline
+{\em const} & std\+::string\& texture\+Id, \\
+\hline
+{\em const} & std\+::string\& file\+Path \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classAssetManager_ac881286653fbb7dcf7b521ebdbb61e16}\label{classAssetManager_ac881286653fbb7dcf7b521ebdbb61e16} 
+\index{AssetManager@{AssetManager}!GetFont@{GetFont}}
+\index{GetFont@{GetFont}!AssetManager@{AssetManager}}
+\doxysubsubsection{\texorpdfstring{GetFont()}{GetFont()}}
+{\footnotesize\ttfamily TTF\+\_\+\+Font \texorpdfstring{$\ast$}{*} Asset\+Manager\+::\+Get\+Font (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{font\+Id }\end{DoxyParamCaption})}
+
+
+
+funcion encargada de retornar una fuente 
+
+
+\begin{DoxyParams}{Parameters}
+{\em const} & std\+::string\& font\+Id, \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+TTF\+\_\+\+Font\texorpdfstring{$\ast$}{*} 
+\end{DoxyReturn}
+\Hypertarget{classAssetManager_a0a9408d3736292bdac9fa462e050f345}\label{classAssetManager_a0a9408d3736292bdac9fa462e050f345} 
+\index{AssetManager@{AssetManager}!GetTexture@{GetTexture}}
+\index{GetTexture@{GetTexture}!AssetManager@{AssetManager}}
+\doxysubsubsection{\texorpdfstring{GetTexture()}{GetTexture()}}
+{\footnotesize\ttfamily SDL\+\_\+\+Texture \texorpdfstring{$\ast$}{*} Asset\+Manager\+::\+Get\+Texture (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{texture\+Id }\end{DoxyParamCaption})}
+
+
+
+funcion encargada de retornar una textura 
+
+
+\begin{DoxyParams}{Parameters}
+{\em const} & std\+::string\& texture\+Id \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+SDL\+\_\+\+Texture\texorpdfstring{$\ast$}{*} 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+src/\+Asset\+Manager/Asset\+Manager.\+hpp\item 
+src/\+Asset\+Manager/Asset\+Manager.\+cpp\end{DoxyCompactItemize}

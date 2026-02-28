@@ -1,0 +1,30 @@
+\doxysection{Sprite\+Component.\+hpp}
+\hypertarget{SpriteComponent_8hpp_source}{}\label{SpriteComponent_8hpp_source}\index{src/Components/SpriteComponent.hpp@{src/Components/SpriteComponent.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ SPRITECOMPONENT\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ SPRITECOMPONENT\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <SDL2/SDL.h>}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00011\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structSpriteComponent}{SpriteComponent}}\ \{}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00013\ \ \ \ \ std::string\ textureId;}
+\DoxyCodeLine{00014\ \ \ \ \ \textcolor{keywordtype}{int}\ width;}
+\DoxyCodeLine{00015\ \ \ \ \ \textcolor{keywordtype}{int}\ heigth;}
+\DoxyCodeLine{00016\ \ \ \ \ SDL\_Rect\ srcRect;}
+\DoxyCodeLine{00017\ }
+\DoxyCodeLine{00026\ \ \ \ \ \mbox{\hyperlink{structSpriteComponent_a9924c6a14066045f94ae9e7fcb54df85}{SpriteComponent}}(\textcolor{keyword}{const}\ std::string\&\ textureId\ =\ \textcolor{stringliteral}{"{}none"{}},\ \textcolor{keywordtype}{int}\ width\ =\ 0}
+\DoxyCodeLine{00027\ \ \ \ \ \ \ \ \ ,\ \textcolor{keywordtype}{int}\ heigth\ =\ 0,\ \textcolor{keywordtype}{int}\ srcRectX\ =\ 0,\ \textcolor{keywordtype}{int}\ srcRectY\ =\ 0)\ \{}
+\DoxyCodeLine{00028\ \ \ \ \ \ \ \ \ this-\/>textureId\ =\ textureId;}
+\DoxyCodeLine{00029\ \ \ \ \ \ \ \ \ this-\/>width\ =\ width;}
+\DoxyCodeLine{00030\ \ \ \ \ \ \ \ \ this-\/>heigth\ =\ heigth;}
+\DoxyCodeLine{00031\ \ \ \ \ \ \ \ \ this-\/>srcRect\ =\ \{srcRectX,\ srcRectY,\ width,\ heigth\};}
+\DoxyCodeLine{00032\ \ \ \ \ \}}
+\DoxyCodeLine{00033\ \};}
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00035\ \textcolor{preprocessor}{\#endif\ \ }\textcolor{comment}{//\ \ SPRITECOMPONENT\_HPP}}
+
+\end{DoxyCode}

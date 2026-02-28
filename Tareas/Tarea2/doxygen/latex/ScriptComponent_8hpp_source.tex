@@ -1,0 +1,26 @@
+\doxysection{Script\+Component.\+hpp}
+\hypertarget{ScriptComponent_8hpp_source}{}\label{ScriptComponent_8hpp_source}\index{src/Components/ScriptComponent.hpp@{src/Components/ScriptComponent.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ SCRIPTCOMPONENT\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ SCRIPTCOMPONENT\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <sol/sol.hpp>}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00010\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structScriptComponent}{ScriptComponent}}\ \{}
+\DoxyCodeLine{00011\ \ \ \ \ sol::function\ update;}
+\DoxyCodeLine{00012\ \ \ \ \ sol::function\ onCollision;}
+\DoxyCodeLine{00013\ \ \ \ \ sol::function\ onClick;}
+\DoxyCodeLine{00014\ }
+\DoxyCodeLine{00021\ \ \ \ \ \mbox{\hyperlink{structScriptComponent_af5635306959e3c811814163f39d01e97}{ScriptComponent}}(sol::function\ onCollision\ =\ sol::lua\_nil,}
+\DoxyCodeLine{00022\ \ \ \ \ \ \ \ \ sol::function\ update\ =\ sol::lua\_nil,}
+\DoxyCodeLine{00023\ \ \ \ \ \ \ \ \ sol::function\ onClick\ =\ sol::lua\_nil)\ \{}
+\DoxyCodeLine{00024\ \ \ \ \ \ \ \ \ this-\/>update\ =\ update;}
+\DoxyCodeLine{00025\ \ \ \ \ \ \ \ \ this-\/>onClick\ =\ onClick;}
+\DoxyCodeLine{00026\ \ \ \ \ \ \ \ \ this-\/>onCollision\ =\ onCollision;}
+\DoxyCodeLine{00027\ \ \ \ \ \}}
+\DoxyCodeLine{00028\ \};}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00030\ \textcolor{preprocessor}{\#endif\ \ }\textcolor{comment}{//\ \ SCRIPTCOMPONENT\_HPP}}
+
+\end{DoxyCode}

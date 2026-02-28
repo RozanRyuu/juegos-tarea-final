@@ -1,0 +1,5 @@
+<map id="ScoreSystem::SubscribeToCollisionEvent" name="ScoreSystem::SubscribeToCollisionEvent">
+<area shape="rect" id="Node000001" title="funcion encargadad de suscribirse al evento de colision" alt="" coords="5,5,197,45"/>
+<area shape="rect" id="Node000002" href="$classScoreSystem.html#a14c52046b76eddd7360afb2bebcac488" title="funcion encargadad de resolver las colisiones" alt="" coords="245,13,435,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="198,23,231,23,231,28,198,28"/>
+</map>

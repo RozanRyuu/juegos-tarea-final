@@ -1,0 +1,48 @@
+#ifndef RENDERSYSTEM_HPP
+#define RENDERSYSTEM_HPP
+
+#include <SDL2/SDL.h>
+
+#include "../ECS/ECS.hpp"
+#include "../Components/SpriteComponent.hpp"
+#include "../Components/TrasnformComponent.hpp"
+#include "../AssetManager/AssetManager.hpp"
+
+class RenderSystem : public System {
+    private:
+        
+    public:
+        RenderSystem() {
+            RequiredComponent<SpriteComponent>();
+            RequiredComponent<TransformComponent>();
+        };
+        ~RenderSystem(){};
+
+        void Update(SDL_Renderer* renderer, SDL_Rect& camera,
+            const std::unique_ptr<AssetManager>& assetManager) {
+            for (auto entity : GetSystemEntities()) {
+                const auto sprite = entity.GetComponent<SpriteComponent>();
+                const auto transform 
+                    = entity.GetComponent<TransformComponent>();
+
+                SDL_Rect srcRect = sprite.srcRect;
+                SDL_Rect dstRect = {
+                    static_cast<int>(transform.position.x - camera.x),
+                    static_cast<int>(transform.position.y - camera.y),
+                    static_cast<int>(sprite.width * transform.scale.x),
+                    static_cast<int>(sprite.heigth * transform.scale.y)
+                };
+                SDL_RenderCopyEx(
+                    renderer,
+                    assetManager->GetTexture(sprite.textureId),
+                    &srcRect,
+                    &dstRect,
+                    transform.rotation,
+                    NULL,
+                    (sprite.flip) ? SDL_FLIP_HORIZONTAL : SDL_FLIP_NONE
+                );
+            }
+        };
+};
+
+#endif  //  RENDERSYSTEM_HPP

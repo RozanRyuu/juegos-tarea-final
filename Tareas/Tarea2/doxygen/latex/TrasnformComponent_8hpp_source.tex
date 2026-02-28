@@ -1,0 +1,29 @@
+\doxysection{Trasnform\+Component.\+hpp}
+\hypertarget{TrasnformComponent_8hpp_source}{}\label{TrasnformComponent_8hpp_source}\index{src/Components/TrasnformComponent.hpp@{src/Components/TrasnformComponent.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ TRANSFORMCOMPONENT\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ TRANSFORMCOMPONENT\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <glm/glm.hpp>}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00010\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structTransformComponent}{TransformComponent}}\ \{}
+\DoxyCodeLine{00011\ }
+\DoxyCodeLine{00012\ \ \ \ \ glm::vec2\ position;}
+\DoxyCodeLine{00013\ \ \ \ \ glm::vec2\ scale;}
+\DoxyCodeLine{00014\ \ \ \ \ glm::vec2\ previousPosition;}
+\DoxyCodeLine{00015\ \ \ \ \ \textcolor{keywordtype}{double}\ rotation;}
+\DoxyCodeLine{00016\ }
+\DoxyCodeLine{00023\ \ \ \ \ \mbox{\hyperlink{structTransformComponent_aca22e6fbb2b5832ef6395c339d8778bf}{TransformComponent}}(glm::vec2\ position\ =\ glm::vec2(0.0,\ 0.0)}
+\DoxyCodeLine{00024\ \ \ \ \ \ \ \ \ ,glm::vec2\ scale\ =\ glm::vec2(1.0,\ 1.0),\ \textcolor{keywordtype}{double}\ rotation\ =\ 0.0)\ \{}
+\DoxyCodeLine{00025\ \ \ \ \ \ \ \ \ this-\/>position\ =\ position;}
+\DoxyCodeLine{00026\ \ \ \ \ \ \ \ \ this-\/>scale=\ scale;}
+\DoxyCodeLine{00027\ \ \ \ \ \ \ \ \ this-\/>previousPosition\ =\ position;}
+\DoxyCodeLine{00028\ \ \ \ \ \ \ \ \ this-\/>rotation\ =\ rotation;}
+\DoxyCodeLine{00029\ \ \ \ \ \}}
+\DoxyCodeLine{00030\ \};}
+\DoxyCodeLine{00031\ }
+\DoxyCodeLine{00032\ }
+\DoxyCodeLine{00033\ \textcolor{preprocessor}{\#endif\ \ }\textcolor{comment}{//\ \ TRANSFORMCOMPONENT\_HPP}}
+
+\end{DoxyCode}

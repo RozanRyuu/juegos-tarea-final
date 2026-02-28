@@ -1,0 +1,40 @@
+\doxysection{Asset\+Manager.\+hpp}
+\hypertarget{AssetManager_8hpp_source}{}\label{AssetManager_8hpp_source}\index{src/AssetManager/AssetManager.hpp@{src/AssetManager/AssetManager.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ ASSETMANAGER\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ ASSETMANAGER\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <SDL2/SDL.h>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <SDL2/SDL\_ttf.h>}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ <map>}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00009\ }
+\DoxyCodeLine{00010\ }
+\DoxyCodeLine{00014\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classAssetManager}{AssetManager}}\ \{}
+\DoxyCodeLine{00015\ \ \ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00016\ \ \ \ \ \ \ \ \ std::map<std::string,\ SDL\_Texture*>\ textures;}
+\DoxyCodeLine{00017\ \ \ \ \ \ \ \ \ std::map<std::string,\ TTF\_Font*>\ fonts;}
+\DoxyCodeLine{00018\ }
+\DoxyCodeLine{00019\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00023\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classAssetManager_a750ae7b39b633fbb6594443aa3ca704b}{AssetManager}}();}
+\DoxyCodeLine{00024\ }
+\DoxyCodeLine{00028\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classAssetManager_a9c89817cbf3516f1451c116e89f47d30}{\string~AssetManager}}();}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classAssetManager_a069acc7f6b59d27b5d7cac6aed4e71f0}{ClearAssets}}();}
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00041\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classAssetManager_ad909ea7e8e389bfb69f1fc9878810555}{AddTexture}}(SDL\_Renderer*\ renderer,\ \textcolor{keyword}{const}\ std::string\&\ textureId}
+\DoxyCodeLine{00042\ \ \ \ \ \ \ \ \ \ \ \ \ ,\ \textcolor{keyword}{const}\ std::string\&\ filePath);}
+\DoxyCodeLine{00043\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00049\ \ \ \ \ \ \ \ \ SDL\_Texture*\ \mbox{\hyperlink{classAssetManager_a0a9408d3736292bdac9fa462e050f345}{GetTexture}}(\textcolor{keyword}{const}\ std::string\&\ textureId);}
+\DoxyCodeLine{00050\ }
+\DoxyCodeLine{00057\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classAssetManager_ae694ffbdab1886410889911610c2270e}{AddFont}}(\textcolor{keyword}{const}\ std::string\&\ fontId,\ \textcolor{keyword}{const}\ std::string\&\ filePath,}
+\DoxyCodeLine{00058\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ fontSize);}
+\DoxyCodeLine{00059\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00065\ \ \ \ \ \ \ \ \ TTF\_Font*\ \mbox{\hyperlink{classAssetManager_ac881286653fbb7dcf7b521ebdbb61e16}{GetFont}}(\textcolor{keyword}{const}\ std::string\&\ fontId);}
+\DoxyCodeLine{00066\ \};}
+\DoxyCodeLine{00067\ }
+\DoxyCodeLine{00068\ \textcolor{preprocessor}{\#endif\ \ }\textcolor{comment}{//\ \ ASSETMANAGER\_HPP}}
+
+\end{DoxyCode}

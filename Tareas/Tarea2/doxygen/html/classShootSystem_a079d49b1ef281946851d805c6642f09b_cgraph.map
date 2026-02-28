@@ -1,0 +1,5 @@
+<map id="ShootSystem::SubscribeToKeyEvent" name="ShootSystem::SubscribeToKeyEvent">
+<area shape="rect" id="Node000001" title="funcion encargadad de suscribirse al evento de key" alt="" coords="5,5,199,45"/>
+<area shape="rect" id="Node000002" href="$classShootSystem.html#aff6914b65f82129709000f861100512a" title="funcion encargadad de resolver los eventos de key" alt="" coords="247,13,441,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="199,23,233,23,233,28,199,28"/>
+</map>

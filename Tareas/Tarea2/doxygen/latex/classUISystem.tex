@@ -1,0 +1,103 @@
+\doxysection{UISystem Class Reference}
+\hypertarget{classUISystem}{}\label{classUISystem}\index{UISystem@{UISystem}}
+
+
+Sistema encargado manejar los eventos de click.  
+
+
+
+
+{\ttfamily \#include $<$UISystem.\+hpp$>$}
+
+
+
+Inheritance diagram for UISystem\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=240pt]{classUISystem__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for UISystem\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=240pt]{classUISystem__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classUISystem_ac930744c42c305f09deacd176045392b}{UISystem}} ()
+\begin{DoxyCompactList}\small\item\em Constructor de la clase. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classUISystem_a48a6998f346dafe48df1a4a028947098}{Subscribe\+To\+Click\+Event}} (std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classEventManager}{Event\+Manager}} $>$ \&event\+Manager)
+\begin{DoxyCompactList}\small\item\em funcion encargadad de suscribirse al evento de click \end{DoxyCompactList}\item 
+\Hypertarget{classUISystem_acb417d3dd7c5e3d27544dbb39eb41ac9}\label{classUISystem_acb417d3dd7c5e3d27544dbb39eb41ac9} 
+void {\bfseries On\+Click\+Event} (\mbox{\hyperlink{classClickEvent}{Click\+Event}} \&e)
+\begin{DoxyCompactList}\small\item\em funcion que ejecuta el onclick especifico de cada entidad que lo posea \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classSystem}{System}}}
+\begin{DoxyCompactItemize}
+\item 
+void {\bfseries Add\+Entity\+To\+System} (\mbox{\hyperlink{classEntity}{Entity}} entity)
+\item 
+void {\bfseries Remove\+Entity\+From\+System} (\mbox{\hyperlink{classEntity}{Entity}} entity)
+\item 
+std\+::vector$<$ \mbox{\hyperlink{classEntity}{Entity}} $>$ {\bfseries Get\+System\+Entities} () const
+\item 
+const Signature \& {\bfseries Get\+Component\+Siganture} () const
+\item 
+{\footnotesize template$<$typename TComponent $>$ }\\void {\bfseries Required\+Component} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Sistema encargado manejar los eventos de click. 
+
+Hereda publicamente de \doxylink{classSystem}{System} \begin{DoxySeeAlso}{See also}
+\doxylink{classSystem}{System} 
+\end{DoxySeeAlso}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classUISystem_ac930744c42c305f09deacd176045392b}\label{classUISystem_ac930744c42c305f09deacd176045392b} 
+\index{UISystem@{UISystem}!UISystem@{UISystem}}
+\index{UISystem@{UISystem}!UISystem@{UISystem}}
+\doxysubsubsection{\texorpdfstring{UISystem()}{UISystem()}}
+{\footnotesize\ttfamily UISystem\+::\+UISystem (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor de la clase. 
+
+Especifica las componentes que necesita tener una entidad para que pueda ser utilizada por el sistema 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classUISystem_a48a6998f346dafe48df1a4a028947098}\label{classUISystem_a48a6998f346dafe48df1a4a028947098} 
+\index{UISystem@{UISystem}!SubscribeToClickEvent@{SubscribeToClickEvent}}
+\index{SubscribeToClickEvent@{SubscribeToClickEvent}!UISystem@{UISystem}}
+\doxysubsubsection{\texorpdfstring{SubscribeToClickEvent()}{SubscribeToClickEvent()}}
+{\footnotesize\ttfamily void UISystem\+::\+Subscribe\+To\+Click\+Event (\begin{DoxyParamCaption}\item[{std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classEventManager}{Event\+Manager}} $>$ \&}]{event\+Manager }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+funcion encargadad de suscribirse al evento de click 
+
+
+\begin{DoxyParams}{Parameters}
+{\em std\+::unique\+\_\+ptr$<$\+Event\+Manager$>$\&} & event\+Manager, sirve para suscri birse al evento \\
+\hline
+\end{DoxyParams}
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classUISystem_a48a6998f346dafe48df1a4a028947098_cgraph}
+\end{center}
+\end{figure}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+src/\+Systems/UISystem.\+hpp\end{DoxyCompactItemize}

@@ -1,0 +1,110 @@
+\doxysection{Script\+System Class Reference}
+\hypertarget{classScriptSystem}{}\label{classScriptSystem}\index{ScriptSystem@{ScriptSystem}}
+
+
+Sistema encargado de manejar los scripts de lua.  
+
+
+
+
+{\ttfamily \#include $<$Script\+System.\+hpp$>$}
+
+
+
+Inheritance diagram for Script\+System\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=240pt]{classScriptSystem__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Script\+System\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=240pt]{classScriptSystem__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classScriptSystem_a589edef008f3275cb8549824628025a0}{Script\+System}} ()
+\begin{DoxyCompactList}\small\item\em Constructor de la clase. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classScriptSystem_a1ec14e2ffb2a02a04fd4e9dcc681502f}{Create\+Lua\+Binding}} (sol\+::state \&lua)
+\begin{DoxyCompactList}\small\item\em funcion encargada de declarar y enlazar las funciones de lua y c++ \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classScriptSystem_a8be209535e6748a164efe36ac6354489}{Update}} (sol\+::state \&lua)
+\begin{DoxyCompactList}\small\item\em funcion encargada de ejecutar el update de los componentes que lo posean \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classSystem}{System}}}
+\begin{DoxyCompactItemize}
+\item 
+void {\bfseries Add\+Entity\+To\+System} (\mbox{\hyperlink{classEntity}{Entity}} entity)
+\item 
+void {\bfseries Remove\+Entity\+From\+System} (\mbox{\hyperlink{classEntity}{Entity}} entity)
+\item 
+std\+::vector$<$ \mbox{\hyperlink{classEntity}{Entity}} $>$ {\bfseries Get\+System\+Entities} () const
+\item 
+const Signature \& {\bfseries Get\+Component\+Siganture} () const
+\item 
+{\footnotesize template$<$typename TComponent $>$ }\\void {\bfseries Required\+Component} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Sistema encargado de manejar los scripts de lua. 
+
+Hereda publicamente de \doxylink{classSystem}{System} \begin{DoxySeeAlso}{See also}
+\doxylink{classSystem}{System} 
+\end{DoxySeeAlso}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classScriptSystem_a589edef008f3275cb8549824628025a0}\label{classScriptSystem_a589edef008f3275cb8549824628025a0} 
+\index{ScriptSystem@{ScriptSystem}!ScriptSystem@{ScriptSystem}}
+\index{ScriptSystem@{ScriptSystem}!ScriptSystem@{ScriptSystem}}
+\doxysubsubsection{\texorpdfstring{ScriptSystem()}{ScriptSystem()}}
+{\footnotesize\ttfamily Script\+System\+::\+Script\+System (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor de la clase. 
+
+Especifica las componentes que necesita tener una entidad para que pueda ser utilizada por el sistema 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classScriptSystem_a1ec14e2ffb2a02a04fd4e9dcc681502f}\label{classScriptSystem_a1ec14e2ffb2a02a04fd4e9dcc681502f} 
+\index{ScriptSystem@{ScriptSystem}!CreateLuaBinding@{CreateLuaBinding}}
+\index{CreateLuaBinding@{CreateLuaBinding}!ScriptSystem@{ScriptSystem}}
+\doxysubsubsection{\texorpdfstring{CreateLuaBinding()}{CreateLuaBinding()}}
+{\footnotesize\ttfamily void Script\+System\+::\+Create\+Lua\+Binding (\begin{DoxyParamCaption}\item[{sol\+::state \&}]{lua }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+funcion encargada de declarar y enlazar las funciones de lua y c++ 
+
+
+\begin{DoxyParams}{Parameters}
+{\em sol\+::state\&} & lua \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classScriptSystem_a8be209535e6748a164efe36ac6354489}\label{classScriptSystem_a8be209535e6748a164efe36ac6354489} 
+\index{ScriptSystem@{ScriptSystem}!Update@{Update}}
+\index{Update@{Update}!ScriptSystem@{ScriptSystem}}
+\doxysubsubsection{\texorpdfstring{Update()}{Update()}}
+{\footnotesize\ttfamily void Script\+System\+::\+Update (\begin{DoxyParamCaption}\item[{sol\+::state \&}]{lua }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+funcion encargada de ejecutar el update de los componentes que lo posean 
+
+
+\begin{DoxyParams}{Parameters}
+{\em sol\+::state\&} & lua \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+src/\+Systems/Script\+System.\+hpp\end{DoxyCompactItemize}

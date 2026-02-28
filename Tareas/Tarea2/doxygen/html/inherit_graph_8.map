@@ -1,0 +1,9 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$classEvent.html" title="Clase que funciona como una interfaz para que otras puedan heredar de ella." alt="" coords="5,55,64,80"/>
+<area shape="rect" id="Node000001" href="$classClickEvent.html" title="Clase de evento especifico para los clicks, este contiene la informacion correcpondiente al evento pa..." alt="" coords="124,5,215,31"/>
+<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="76,49,133,28,135,33,78,54"/>
+<area shape="rect" id="Node000002" href="$classCollisionEvent.html" title="Clase de evento especifico para las colisiones, este contiene la informacion correcpondiente al event..." alt="" coords="112,55,227,80"/>
+<area shape="poly" id="edge2_Node000000_Node000002" title=" " alt="" coords="78,65,112,65,112,70,78,70"/>
+<area shape="rect" id="Node000003" href="$classShootEvent.html" title="Clase de evento especifico para los disparos, este contiene la informacion correcpondiente al evento ..." alt="" coords="121,104,217,129"/>
+<area shape="poly" id="edge3_Node000000_Node000003" title=" " alt="" coords="78,80,135,101,133,106,76,85"/>
+</map>

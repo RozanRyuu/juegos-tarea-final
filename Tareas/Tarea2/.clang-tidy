@@ -1,0 +1,14 @@
+Checks: 
+  '-*, clang-analyzer-*, modernize-*, performance-*, readability-*'
+
+CheckOptions:
+  clang-analyzer-core.uninitialized.Assign: true
+  clang-analyzer-core.uninitialized.Value: true
+  modernize-use-auto: true
+  performance-for-range-copy: true
+  readability-identifier-naming:
+    CheckGlobalVariables: false
+    CheckLocalVariables: true
+    CheckStaticVariables: true
+    CheckFunctionParameters: true
+    CheckConstructorParameters: true

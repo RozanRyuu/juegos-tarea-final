@@ -1,0 +1,124 @@
+\doxysection{Shoot\+System Class Reference}
+\hypertarget{classShootSystem}{}\label{classShootSystem}\index{ShootSystem@{ShootSystem}}
+
+
+Sistema encargado manejar las balas del jugador.  
+
+
+
+
+{\ttfamily \#include $<$Shoot\+System.\+hpp$>$}
+
+
+
+Inheritance diagram for Shoot\+System\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=240pt]{classShootSystem__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Shoot\+System\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=240pt]{classShootSystem__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classShootSystem_af904d988841f1ebbc75ca3f5d2abd441}{Shoot\+System}} ()
+\begin{DoxyCompactList}\small\item\em Constructor de la clase. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classShootSystem_a079d49b1ef281946851d805c6642f09b}{Subscribe\+To\+Key\+Event}} (std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classEventManager}{Event\+Manager}} $>$ \&event\+Manager)
+\begin{DoxyCompactList}\small\item\em funcion encargadad de suscribirse al evento de key \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classShootSystem_aff6914b65f82129709000f861100512a}{On\+Key\+Event}} (\mbox{\hyperlink{classShootEvent}{Shoot\+Event}} \&e)
+\begin{DoxyCompactList}\small\item\em funcion encargadad de resolver los eventos de key \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classSystem}{System}}}
+\begin{DoxyCompactItemize}
+\item 
+void {\bfseries Add\+Entity\+To\+System} (\mbox{\hyperlink{classEntity}{Entity}} entity)
+\item 
+void {\bfseries Remove\+Entity\+From\+System} (\mbox{\hyperlink{classEntity}{Entity}} entity)
+\item 
+std\+::vector$<$ \mbox{\hyperlink{classEntity}{Entity}} $>$ {\bfseries Get\+System\+Entities} () const
+\item 
+const Signature \& {\bfseries Get\+Component\+Siganture} () const
+\item 
+{\footnotesize template$<$typename TComponent $>$ }\\void {\bfseries Required\+Component} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Sistema encargado manejar las balas del jugador. 
+
+Hereda publicamente de \doxylink{classSystem}{System} \begin{DoxySeeAlso}{See also}
+\doxylink{classSystem}{System} 
+\end{DoxySeeAlso}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classShootSystem_af904d988841f1ebbc75ca3f5d2abd441}\label{classShootSystem_af904d988841f1ebbc75ca3f5d2abd441} 
+\index{ShootSystem@{ShootSystem}!ShootSystem@{ShootSystem}}
+\index{ShootSystem@{ShootSystem}!ShootSystem@{ShootSystem}}
+\doxysubsubsection{\texorpdfstring{ShootSystem()}{ShootSystem()}}
+{\footnotesize\ttfamily Shoot\+System\+::\+Shoot\+System (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor de la clase. 
+
+Especifica las componentes que necesita tener una entidad para que pueda ser utilizada por el sistema 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classShootSystem_aff6914b65f82129709000f861100512a}\label{classShootSystem_aff6914b65f82129709000f861100512a} 
+\index{ShootSystem@{ShootSystem}!OnKeyEvent@{OnKeyEvent}}
+\index{OnKeyEvent@{OnKeyEvent}!ShootSystem@{ShootSystem}}
+\doxysubsubsection{\texorpdfstring{OnKeyEvent()}{OnKeyEvent()}}
+{\footnotesize\ttfamily void Shoot\+System\+::\+On\+Key\+Event (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classShootEvent}{Shoot\+Event}} \&}]{e }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+funcion encargadad de resolver los eventos de key 
+
+
+\begin{DoxyParams}{Parameters}
+{\em Collision\+Event\&} & e, trae los datos del evento \\
+\hline
+\end{DoxyParams}
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classShootSystem_aff6914b65f82129709000f861100512a_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classShootSystem_a079d49b1ef281946851d805c6642f09b}\label{classShootSystem_a079d49b1ef281946851d805c6642f09b} 
+\index{ShootSystem@{ShootSystem}!SubscribeToKeyEvent@{SubscribeToKeyEvent}}
+\index{SubscribeToKeyEvent@{SubscribeToKeyEvent}!ShootSystem@{ShootSystem}}
+\doxysubsubsection{\texorpdfstring{SubscribeToKeyEvent()}{SubscribeToKeyEvent()}}
+{\footnotesize\ttfamily void Shoot\+System\+::\+Subscribe\+To\+Key\+Event (\begin{DoxyParamCaption}\item[{std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classEventManager}{Event\+Manager}} $>$ \&}]{event\+Manager }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+funcion encargadad de suscribirse al evento de key 
+
+
+\begin{DoxyParams}{Parameters}
+{\em std\+::unique\+\_\+ptr$<$\+Event\+Manager$>$\&} & event\+Manager, sirve para suscri birse al evento \\
+\hline
+\end{DoxyParams}
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classShootSystem_a079d49b1ef281946851d805c6642f09b_cgraph}
+\end{center}
+\end{figure}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+src/\+Systems/Shoot\+System.\+hpp\end{DoxyCompactItemize}

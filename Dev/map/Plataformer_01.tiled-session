@@ -1,0 +1,51 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "",
+    "expandedProjectPaths": [
+    ],
+    "fileStates": {
+        "level_01.tmx": {
+            "expandedObjectLayers": [
+                2
+            ],
+            "scale": 3,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 2251,
+                "y": 662.6666666666666
+            }
+        },
+        "mario1.tmx": {
+            "scale": 0.0986328125,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 3528.2376237623766,
+                "y": 2189.940594059406
+            }
+        },
+        "terrarin.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        }
+    },
+    "last.imagePath": "/home/grillo/Documentos/repos/creacionvideojuegos_moisesariasgrillo/Dev/pixel_selecction",
+    "map.height": 38,
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "map.width": 50,
+    "openFiles": [
+    ],
+    "project": "Plataformer_01.tiled-project",
+    "recentFiles": [
+        "terrarin.tsx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    }
+}

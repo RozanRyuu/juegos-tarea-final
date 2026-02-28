@@ -1,0 +1,78 @@
+\doxysection{Event\+Manager Class Reference}
+\hypertarget{classEventManager}{}\label{classEventManager}\index{EventManager@{EventManager}}
+
+
+Clase encargada del manejo de los eventos del juego.  
+
+
+
+
+{\ttfamily \#include $<$Event\+Manager.\+hpp$>$}
+
+
+
+Collaboration diagram for Event\+Manager\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=198pt]{classEventManager__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classEventManager_a89099b22114f158b5c530edfea52371d}\label{classEventManager_a89099b22114f158b5c530edfea52371d} 
+{\bfseries Event\+Manager} ()
+\begin{DoxyCompactList}\small\item\em Constructor de la clase. \end{DoxyCompactList}\item 
+\Hypertarget{classEventManager_a16c536386f3b6f9b1a4317f062bcc41e}\label{classEventManager_a16c536386f3b6f9b1a4317f062bcc41e} 
+void {\bfseries Reset} ()
+\begin{DoxyCompactList}\small\item\em funcion encargada de limpiar las subscripciones \end{DoxyCompactList}\item 
+{\footnotesize template$<$typename TEvent , typename TOwner $>$ }\\void \mbox{\hyperlink{classEventManager_ac35d317f64ca557bd816978e74e67905}{Suscribers\+To\+Event}} (TOwner \texorpdfstring{$\ast$}{*}owner\+Instance, void(TOwner\+::\texorpdfstring{$\ast$}{*}callback\+Function)(TEvent \&))
+\begin{DoxyCompactList}\small\item\em funcion encargada de subscribirse a un evento \end{DoxyCompactList}\item 
+{\footnotesize template$<$typename TEvent , typename... TArgs$>$ }\\void \mbox{\hyperlink{classEventManager_aebd9000d757904b0ba36c206579f9ada}{Emit\+Event}} (TArgs \&\&... args)
+\begin{DoxyCompactList}\small\item\em funcion encargada de emitir los eventos necesarios \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Clase encargada del manejo de los eventos del juego. 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classEventManager_aebd9000d757904b0ba36c206579f9ada}\label{classEventManager_aebd9000d757904b0ba36c206579f9ada} 
+\index{EventManager@{EventManager}!EmitEvent@{EmitEvent}}
+\index{EmitEvent@{EmitEvent}!EventManager@{EventManager}}
+\doxysubsubsection{\texorpdfstring{EmitEvent()}{EmitEvent()}}
+{\footnotesize\ttfamily template$<$typename TEvent , typename... TArgs$>$ \\
+void Event\+Manager\+::\+Emit\+Event (\begin{DoxyParamCaption}\item[{TArgs \&\&...}]{args }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+funcion encargada de emitir los eventos necesarios 
+
+
+\begin{DoxyParams}{Parameters}
+{\em TArgs\&\&...} & args \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classEventManager_ac35d317f64ca557bd816978e74e67905}\label{classEventManager_ac35d317f64ca557bd816978e74e67905} 
+\index{EventManager@{EventManager}!SuscribersToEvent@{SuscribersToEvent}}
+\index{SuscribersToEvent@{SuscribersToEvent}!EventManager@{EventManager}}
+\doxysubsubsection{\texorpdfstring{SuscribersToEvent()}{SuscribersToEvent()}}
+{\footnotesize\ttfamily template$<$typename TEvent , typename TOwner $>$ \\
+void Event\+Manager\+::\+Suscribers\+To\+Event (\begin{DoxyParamCaption}\item[{TOwner \texorpdfstring{$\ast$}{*}}]{owner\+Instance,  }\item[{void(TOwner\+::\texorpdfstring{$\ast$}{*})(TEvent \&)}]{callback\+Function }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+funcion encargada de subscribirse a un evento 
+
+
+\begin{DoxyParams}{Parameters}
+{\em TOwner\texorpdfstring{$\ast$}{*}} & owner\+Instance \\
+\hline
+{\em void} & (TOwner\+:\+:\texorpdfstring{$\ast$}{*}callback\+Function)(TEvent\&) \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+src/\+Event\+Manager/Event\+Manager.\+hpp\end{DoxyCompactItemize}

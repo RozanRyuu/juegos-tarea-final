@@ -1,0 +1,5 @@
+<map id="ShootEvent" name="ShootEvent">
+<area shape="rect" id="Node000001" title="Clase de evento especifico para los disparos, este contiene la informacion correcpondiente al evento ..." alt="" coords="5,119,119,184"/>
+<area shape="rect" id="Node000002" href="$classEvent.html" title="Clase que funciona como una interfaz para que otras puedan heredar de ella." alt="" coords="24,5,100,71"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="65,84,65,119,59,119,59,84"/>
+</map>

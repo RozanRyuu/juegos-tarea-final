@@ -1,0 +1,93 @@
+\doxysection{Movement\+System Class Reference}
+\hypertarget{classMovementSystem}{}\label{classMovementSystem}\index{MovementSystem@{MovementSystem}}
+
+
+Sistema encargado manejar el movimiento del jugador.  
+
+
+
+
+{\ttfamily \#include $<$Movement\+System.\+hpp$>$}
+
+
+
+Inheritance diagram for Movement\+System\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=240pt]{classMovementSystem__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Movement\+System\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=240pt]{classMovementSystem__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classMovementSystem_aa4aa9fe699f3d2b88c1591ad1144d937}{Movement\+System}} ()
+\begin{DoxyCompactList}\small\item\em Constructor de la clase. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classMovementSystem_abce99ee04a69caecc85823fd16790de6}{Update}} (double dt)
+\begin{DoxyCompactList}\small\item\em funcion encargada de modificar las posiciones para generar el movimiento \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classSystem}{System}}}
+\begin{DoxyCompactItemize}
+\item 
+void {\bfseries Add\+Entity\+To\+System} (\mbox{\hyperlink{classEntity}{Entity}} entity)
+\item 
+void {\bfseries Remove\+Entity\+From\+System} (\mbox{\hyperlink{classEntity}{Entity}} entity)
+\item 
+std\+::vector$<$ \mbox{\hyperlink{classEntity}{Entity}} $>$ {\bfseries Get\+System\+Entities} () const
+\item 
+const Signature \& {\bfseries Get\+Component\+Siganture} () const
+\item 
+{\footnotesize template$<$typename TComponent $>$ }\\void {\bfseries Required\+Component} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Sistema encargado manejar el movimiento del jugador. 
+
+Hereda publicamente de \doxylink{classSystem}{System} \begin{DoxySeeAlso}{See also}
+\doxylink{classSystem}{System} 
+\end{DoxySeeAlso}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classMovementSystem_aa4aa9fe699f3d2b88c1591ad1144d937}\label{classMovementSystem_aa4aa9fe699f3d2b88c1591ad1144d937} 
+\index{MovementSystem@{MovementSystem}!MovementSystem@{MovementSystem}}
+\index{MovementSystem@{MovementSystem}!MovementSystem@{MovementSystem}}
+\doxysubsubsection{\texorpdfstring{MovementSystem()}{MovementSystem()}}
+{\footnotesize\ttfamily Movement\+System\+::\+Movement\+System (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor de la clase. 
+
+Especifica las componentes que necesita tener una entidad para que pueda ser utilizada por el sistema 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classMovementSystem_abce99ee04a69caecc85823fd16790de6}\label{classMovementSystem_abce99ee04a69caecc85823fd16790de6} 
+\index{MovementSystem@{MovementSystem}!Update@{Update}}
+\index{Update@{Update}!MovementSystem@{MovementSystem}}
+\doxysubsubsection{\texorpdfstring{Update()}{Update()}}
+{\footnotesize\ttfamily void Movement\+System\+::\+Update (\begin{DoxyParamCaption}\item[{double}]{dt }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+funcion encargada de modificar las posiciones para generar el movimiento 
+
+
+\begin{DoxyParams}{Parameters}
+{\em double} & dt \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+src/\+Systems/Movement\+System.\+hpp\end{DoxyCompactItemize}

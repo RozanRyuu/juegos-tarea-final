@@ -1,0 +1,62 @@
+\doxysection{Registry Class Reference}
+\hypertarget{classRegistry}{}\label{classRegistry}\index{Registry@{Registry}}
+
+
+Collaboration diagram for Registry\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=206pt]{classRegistry__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classRegistry_a21eec592a9c1fee90f18796f07fd9ad8}\label{classRegistry_a21eec592a9c1fee90f18796f07fd9ad8} 
+void {\bfseries Update} ()
+\item 
+\Hypertarget{classRegistry_ae36c6bd54bef0eb69a0083b371a64d65}\label{classRegistry_ae36c6bd54bef0eb69a0083b371a64d65} 
+\mbox{\hyperlink{classEntity}{Entity}} {\bfseries Create\+Entity} ()
+\item 
+\Hypertarget{classRegistry_a037ed17399c2adc565abb9465fea5e0b}\label{classRegistry_a037ed17399c2adc565abb9465fea5e0b} 
+void {\bfseries Kill\+Entity} (\mbox{\hyperlink{classEntity}{Entity}} entity)
+\item 
+\Hypertarget{classRegistry_af83a9dbdfa3690c9fa030a45f815a4ed}\label{classRegistry_af83a9dbdfa3690c9fa030a45f815a4ed} 
+{\footnotesize template$<$typename TComponent , typename... TArgs$>$ }\\void {\bfseries Add\+Component} (\mbox{\hyperlink{classEntity}{Entity}} entity, TArgs \&\&... args)
+\item 
+\Hypertarget{classRegistry_a983d52e579dde04607b487ed3dc800ee}\label{classRegistry_a983d52e579dde04607b487ed3dc800ee} 
+{\footnotesize template$<$typename TComponent $>$ }\\void {\bfseries Remove\+Component} (\mbox{\hyperlink{classEntity}{Entity}} entity)
+\item 
+\Hypertarget{classRegistry_a546f2f77b638e76348213fb05ab0c125}\label{classRegistry_a546f2f77b638e76348213fb05ab0c125} 
+{\footnotesize template$<$typename TComponent $>$ }\\bool {\bfseries Has\+Component} (\mbox{\hyperlink{classEntity}{Entity}} entity) const
+\item 
+\Hypertarget{classRegistry_a97595f0490bb3f6439f66d89ae31a4a7}\label{classRegistry_a97595f0490bb3f6439f66d89ae31a4a7} 
+{\footnotesize template$<$typename TComponent $>$ }\\TComponent \& {\bfseries Get\+Component} (\mbox{\hyperlink{classEntity}{Entity}} entity) const
+\item 
+\Hypertarget{classRegistry_a782e56e2f62766b38436ca408c6e2a9f}\label{classRegistry_a782e56e2f62766b38436ca408c6e2a9f} 
+{\footnotesize template$<$typename TSystem , typename... TArgs$>$ }\\void {\bfseries Add\+System} (TArgs \&\&... args)
+\item 
+\Hypertarget{classRegistry_a8dba180c0abfb4fde4dc0e8e02b92c98}\label{classRegistry_a8dba180c0abfb4fde4dc0e8e02b92c98} 
+{\footnotesize template$<$typename TSystem $>$ }\\void {\bfseries Remove\+System} ()
+\item 
+\Hypertarget{classRegistry_ad391a4b83ef897f5a702c3b642af9b48}\label{classRegistry_ad391a4b83ef897f5a702c3b642af9b48} 
+{\footnotesize template$<$typename TSystem $>$ }\\bool {\bfseries Has\+System} () const
+\item 
+\Hypertarget{classRegistry_a3fc393f847176146d1cb0a8c2b683874}\label{classRegistry_a3fc393f847176146d1cb0a8c2b683874} 
+{\footnotesize template$<$typename TSystem $>$ }\\TSystem \& {\bfseries Get\+System} () const
+\item 
+\Hypertarget{classRegistry_adf23fc49a82ee4c382463d3d40626605}\label{classRegistry_adf23fc49a82ee4c382463d3d40626605} 
+void {\bfseries Add\+Entity\+To\+Systems} (\mbox{\hyperlink{classEntity}{Entity}} entity)
+\item 
+\Hypertarget{classRegistry_af148a233165c929304b3ac1b55a03b41}\label{classRegistry_af148a233165c929304b3ac1b55a03b41} 
+void {\bfseries Remove\+Entity\+From\+Systems} (\mbox{\hyperlink{classEntity}{Entity}} entity)
+\item 
+\Hypertarget{classRegistry_a8240ef787e32a6ceba79519758de5a34}\label{classRegistry_a8240ef787e32a6ceba79519758de5a34} 
+void {\bfseries Clear\+All\+Entities} ()
+\end{DoxyCompactItemize}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+src/\+ECS/ECS.\+hpp\item 
+src/\+ECS/ECS.\+cpp\end{DoxyCompactItemize}

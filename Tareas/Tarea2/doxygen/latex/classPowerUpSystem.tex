@@ -1,0 +1,124 @@
+\doxysection{Power\+Up\+System Class Reference}
+\hypertarget{classPowerUpSystem}{}\label{classPowerUpSystem}\index{PowerUpSystem@{PowerUpSystem}}
+
+
+Sistema encargado manejar los power ups del juego.  
+
+
+
+
+{\ttfamily \#include $<$Power\+Up\+System.\+hpp$>$}
+
+
+
+Inheritance diagram for Power\+Up\+System\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=240pt]{classPowerUpSystem__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Power\+Up\+System\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=240pt]{classPowerUpSystem__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classPowerUpSystem_a73b48dfa3e93607cfcf61bd6e11ccf4c}{Power\+Up\+System}} ()
+\begin{DoxyCompactList}\small\item\em Constructor de la clase. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classPowerUpSystem_a4fb01c6238c254cf3b1935fd902718fc}{Subscribe\+To\+Collision\+Event}} (std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classEventManager}{Event\+Manager}} $>$ \&event\+Manager)
+\begin{DoxyCompactList}\small\item\em funcion encargadad de suscribirse al evento de colision \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classPowerUpSystem_a3016d92fe5c4e7ffcb3e107354f24871}{On\+Collision}} (\mbox{\hyperlink{classCollisionEvent}{Collision\+Event}} \&e)
+\begin{DoxyCompactList}\small\item\em funcion encargadad de resolver los power ups \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classSystem}{System}}}
+\begin{DoxyCompactItemize}
+\item 
+void {\bfseries Add\+Entity\+To\+System} (\mbox{\hyperlink{classEntity}{Entity}} entity)
+\item 
+void {\bfseries Remove\+Entity\+From\+System} (\mbox{\hyperlink{classEntity}{Entity}} entity)
+\item 
+std\+::vector$<$ \mbox{\hyperlink{classEntity}{Entity}} $>$ {\bfseries Get\+System\+Entities} () const
+\item 
+const Signature \& {\bfseries Get\+Component\+Siganture} () const
+\item 
+{\footnotesize template$<$typename TComponent $>$ }\\void {\bfseries Required\+Component} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Sistema encargado manejar los power ups del juego. 
+
+Hereda publicamente de \doxylink{classSystem}{System} \begin{DoxySeeAlso}{See also}
+\doxylink{classSystem}{System} 
+\end{DoxySeeAlso}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classPowerUpSystem_a73b48dfa3e93607cfcf61bd6e11ccf4c}\label{classPowerUpSystem_a73b48dfa3e93607cfcf61bd6e11ccf4c} 
+\index{PowerUpSystem@{PowerUpSystem}!PowerUpSystem@{PowerUpSystem}}
+\index{PowerUpSystem@{PowerUpSystem}!PowerUpSystem@{PowerUpSystem}}
+\doxysubsubsection{\texorpdfstring{PowerUpSystem()}{PowerUpSystem()}}
+{\footnotesize\ttfamily Power\+Up\+System\+::\+Power\+Up\+System (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor de la clase. 
+
+Especifica las componentes que necesita tener una entidad para que pueda ser utilizada por el sistema 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classPowerUpSystem_a3016d92fe5c4e7ffcb3e107354f24871}\label{classPowerUpSystem_a3016d92fe5c4e7ffcb3e107354f24871} 
+\index{PowerUpSystem@{PowerUpSystem}!OnCollision@{OnCollision}}
+\index{OnCollision@{OnCollision}!PowerUpSystem@{PowerUpSystem}}
+\doxysubsubsection{\texorpdfstring{OnCollision()}{OnCollision()}}
+{\footnotesize\ttfamily void Power\+Up\+System\+::\+On\+Collision (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classCollisionEvent}{Collision\+Event}} \&}]{e }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+funcion encargadad de resolver los power ups 
+
+
+\begin{DoxyParams}{Parameters}
+{\em Collision\+Event\&} & e, trae los datos del evento \\
+\hline
+\end{DoxyParams}
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classPowerUpSystem_a3016d92fe5c4e7ffcb3e107354f24871_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classPowerUpSystem_a4fb01c6238c254cf3b1935fd902718fc}\label{classPowerUpSystem_a4fb01c6238c254cf3b1935fd902718fc} 
+\index{PowerUpSystem@{PowerUpSystem}!SubscribeToCollisionEvent@{SubscribeToCollisionEvent}}
+\index{SubscribeToCollisionEvent@{SubscribeToCollisionEvent}!PowerUpSystem@{PowerUpSystem}}
+\doxysubsubsection{\texorpdfstring{SubscribeToCollisionEvent()}{SubscribeToCollisionEvent()}}
+{\footnotesize\ttfamily void Power\+Up\+System\+::\+Subscribe\+To\+Collision\+Event (\begin{DoxyParamCaption}\item[{std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classEventManager}{Event\+Manager}} $>$ \&}]{event\+Manager }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+funcion encargadad de suscribirse al evento de colision 
+
+
+\begin{DoxyParams}{Parameters}
+{\em std\+::unique\+\_\+ptr$<$\+Event\+Manager$>$\&} & event\+Manager, sirve para suscri-\/ birse al evento \\
+\hline
+\end{DoxyParams}
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classPowerUpSystem_a4fb01c6238c254cf3b1935fd902718fc_cgraph}
+\end{center}
+\end{figure}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+src/\+Systems/Power\+Up\+System.\+hpp\end{DoxyCompactItemize}

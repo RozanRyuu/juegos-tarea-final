@@ -1,0 +1,36 @@
+\doxysection{Text\+Component.\+hpp}
+\hypertarget{TextComponent_8hpp_source}{}\label{TextComponent_8hpp_source}\index{src/Components/TextComponent.hpp@{src/Components/TextComponent.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ TEXTCOMPONENT\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ TEXTCOMPONENT\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <SDL2/SDL.h>}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00011\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structTextComponent}{TextComponent}}\ \{}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00013\ \ \ \ \ std::string\ text;}
+\DoxyCodeLine{00014\ \ \ \ \ std::string\ fontId;}
+\DoxyCodeLine{00015\ \ \ \ \ SDL\_Color\ color;}
+\DoxyCodeLine{00016\ \ \ \ \ \textcolor{keywordtype}{int}\ width;}
+\DoxyCodeLine{00017\ \ \ \ \ \textcolor{keywordtype}{int}\ height;}
+\DoxyCodeLine{00018\ }
+\DoxyCodeLine{00028\ \ \ \ \ \mbox{\hyperlink{structTextComponent_acacc03d64bb40de7297b8ea0db7c9cb4}{TextComponent}}(\textcolor{keyword}{const}\ std::string\&\ text\ =\ \textcolor{stringliteral}{"{}"{}},\ \textcolor{keyword}{const}\ std::string\&\ fontId\ =\ \textcolor{stringliteral}{"{}"{}},}
+\DoxyCodeLine{00029\ \ \ \ \ \ \ \ \ u\_char\ r\ =\ 0,\ u\_char\ g\ =\ 0,\ u\_char\ b\ =\ 0,\ u\_char\ a\ =\ 0)\{}
+\DoxyCodeLine{00030\ \ \ \ \ \ \ \ \ this-\/>text\ =\ text;}
+\DoxyCodeLine{00031\ \ \ \ \ \ \ \ \ this-\/>fontId\ =\ fontId;}
+\DoxyCodeLine{00032\ \ \ \ \ \ \ \ \ this-\/>color.r\ =\ r;}
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ this-\/>color.g\ =\ g;}
+\DoxyCodeLine{00034\ \ \ \ \ \ \ \ \ this-\/>color.b\ =\ b;}
+\DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ this-\/>color.a\ =\ a;}
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ this-\/>height\ =\ 0;}
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ this-\/>width\ =\ 0;}
+\DoxyCodeLine{00038\ \ \ \ \ \}}
+\DoxyCodeLine{00039\ \};}
+\DoxyCodeLine{00040\ }
+\DoxyCodeLine{00041\ }
+\DoxyCodeLine{00042\ \textcolor{preprocessor}{\#endif\ \ }\textcolor{comment}{//\ \ TEXTCOMPONENT\_HPP}}
+
+\end{DoxyCode}

@@ -1,0 +1,25 @@
+\doxysection{Shooting\+Component.\+hpp}
+\hypertarget{ShootingComponent_8hpp_source}{}\label{ShootingComponent_8hpp_source}\index{src/Components/ShootingComponent.hpp@{src/Components/ShootingComponent.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ SHOOTINGCOMPONENT\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ SHOOTINGCOMPONENT\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <chrono>}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00010\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structShootingComponent}{ShootingComponent}}\ \{}
+\DoxyCodeLine{00011\ }
+\DoxyCodeLine{00012\ \ \ \ \ \textcolor{keywordtype}{float}\ cooldown;}
+\DoxyCodeLine{00013\ \ \ \ \ std::chrono::time\_point<std::chrono::steady\_clock>\ lastShootTime;}
+\DoxyCodeLine{00014\ \ \ \ \ \textcolor{keywordtype}{float}\ bulletLifeTime;}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00021\ \ \ \ \ \mbox{\hyperlink{structShootingComponent_a9c720bdbdcdd97523194b1cd1db78720}{ShootingComponent}}(\textcolor{keywordtype}{float}\ cooldown\ =\ 0.5f,\ \textcolor{keywordtype}{float}\ bulletLifeTime\ =\ 2.0f)\ \{}
+\DoxyCodeLine{00022\ \ \ \ \ \ \ \ \ this-\/>lastShootTime\ =\ std::chrono::steady\_clock::now();}
+\DoxyCodeLine{00023\ \ \ \ \ \ \ \ \ this-\/>cooldown\ =\ cooldown;}
+\DoxyCodeLine{00024\ \ \ \ \ \ \ \ \ this-\/>bulletLifeTime\ =\ bulletLifeTime;}
+\DoxyCodeLine{00025\ \ \ \ \ \}}
+\DoxyCodeLine{00026\ \};}
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00028\ \textcolor{preprocessor}{\#endif\ \ }\textcolor{comment}{//\ SHOOTINGCOMPONENT\_HPP}}
+
+\end{DoxyCode}

@@ -1,0 +1,5 @@
+<map id="DamageSystem::SubscribeToCollisionEvent" name="DamageSystem::SubscribeToCollisionEvent">
+<area shape="rect" id="Node000001" title="funcion encargadad de suscribirse al evento de colision" alt="" coords="5,5,216,45"/>
+<area shape="rect" id="Node000002" href="$classDamageSystem.html#a5ca0f5cd89b13034d19702ae11d4c323" title="funcion encargadad de resolver las colisiones" alt="" coords="264,13,472,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="216,23,250,23,250,28,216,28"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="CircleCollisionSystem::CheckCircularCollision" name="CircleCollisionSystem::CheckCircularCollision">
+<area shape="rect" id="Node000001" title="funcion encargadad de carcular las colisiones circulares" alt="" coords="217,5,393,45"/>
+<area shape="rect" id="Node000002" href="$classCircleCollisionSystem.html#a915032da475d8b7f47eb0d3d529b502c" title="Fucnion encargada de emitir evetos de colisiones." alt="" coords="5,5,169,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="204,28,169,28,169,23,204,23"/>
+</map>

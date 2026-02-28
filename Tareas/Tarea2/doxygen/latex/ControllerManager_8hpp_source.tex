@@ -1,0 +1,55 @@
+\doxysection{Controller\+Manager.\+hpp}
+\hypertarget{ControllerManager_8hpp_source}{}\label{ControllerManager_8hpp_source}\index{src/ControllerManager/ControllerManager.hpp@{src/ControllerManager/ControllerManager.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ CONTROLLERMANAGER\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ CONTROLLERMANAGER\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <SDL2/SDL.h>}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <map>}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ <tuple>}}
+\DoxyCodeLine{00009\ }
+\DoxyCodeLine{00013\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classControllerManager}{ControllerManager}}\ \{}
+\DoxyCodeLine{00014\ }
+\DoxyCodeLine{00015\ \ \ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00016\ \ \ \ \ \ \ \ \ std::map<std::string,\ int>\ actionKeyName;}
+\DoxyCodeLine{00017\ \ \ \ \ \ \ \ \ std::map<int,\ bool>\ keyDown;}
+\DoxyCodeLine{00018\ }
+\DoxyCodeLine{00019\ \ \ \ \ \ \ \ \ std::map<std::string,\ int>\ mouseButtonName;}
+\DoxyCodeLine{00020\ \ \ \ \ \ \ \ \ std::map<int,\ bool>\ mouseButtonDown;}
+\DoxyCodeLine{00021\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ mousePosX;}
+\DoxyCodeLine{00022\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ mousePosY;}
+\DoxyCodeLine{00023\ }
+\DoxyCodeLine{00024\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00028\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classControllerManager_a9888279ea2d5aede348d39d5efe913cc}{ControllerManager}}();}
+\DoxyCodeLine{00029\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classControllerManager_a2907bd660f1a870b6d50aa07fdf745d9}{\string~ControllerManager}}();}
+\DoxyCodeLine{00034\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00038\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classControllerManager_a53fcc8ef5ff8f6b44539af306edd11d7}{Clear}}();}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00045\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classControllerManager_afb76cab20e4079e7e55f06f51c34e8de}{AddActionKey}}(\textcolor{keyword}{const}\ std::string\&\ action,\ \textcolor{keywordtype}{int}\ keyCode);}
+\DoxyCodeLine{00046\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00051\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classControllerManager_ae9dd42186315a9c4ac5345e720cd45d3}{KeyDown}}(\textcolor{keywordtype}{int}\ keyCode);}
+\DoxyCodeLine{00052\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00057\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classControllerManager_a307b3731844045f5eedcb7b61660bd22}{KeyUp}}(\textcolor{keywordtype}{int}\ keyCode);}
+\DoxyCodeLine{00058\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00064\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classControllerManager_afdd49ee7ff4c9f5296e63c22a8d53fc2}{IsActionActivate}}(\textcolor{keyword}{const}\ std::string\&\ action);}
+\DoxyCodeLine{00065\ }
+\DoxyCodeLine{00071\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classControllerManager_a21205ba3ddc42c6af776744a1d44e468}{AddMouseButton}}(\textcolor{keyword}{const}\ std::string\&\ name,\ \textcolor{keywordtype}{int}\ buttonCode);}
+\DoxyCodeLine{00072\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00077\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classControllerManager_a7c45f3722d7af86f965b3eda8cf9f42e}{MouseButtonDown}}(\textcolor{keywordtype}{int}\ buttonCode);}
+\DoxyCodeLine{00078\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00083\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classControllerManager_a5a47f6c869bcd435dc5eb7e68d6ae100}{MouseButtonUp}}(\textcolor{keywordtype}{int}\ buttonCode);}
+\DoxyCodeLine{00084\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00090\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classControllerManager_adada9a48cfbfed2ff647d72f186f5016}{IsMouseButtonDown}}(\textcolor{keyword}{const}\ std::string\&\ name);}
+\DoxyCodeLine{00091\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00097\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classControllerManager_a242fc93e82a562885f9dbd67b298cd90}{SetMousePosition}}(\textcolor{keywordtype}{int}\ x,\ \textcolor{keywordtype}{int}\ y);}
+\DoxyCodeLine{00098\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00103\ \ \ \ \ \ \ \ \ std::tuple<int,int>\ \mbox{\hyperlink{classControllerManager_ac6fd76205ef4622757f8f0cb77126596}{GetMousePosition}}();}
+\DoxyCodeLine{00104\ \};}
+\DoxyCodeLine{00105\ }
+\DoxyCodeLine{00106\ \textcolor{preprocessor}{\#endif\ \ }\textcolor{comment}{//\ CONTROLLERMANAGER\_HPP}}
+
+\end{DoxyCode}

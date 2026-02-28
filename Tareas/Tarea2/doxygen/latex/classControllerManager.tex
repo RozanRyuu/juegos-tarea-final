@@ -1,0 +1,224 @@
+\doxysection{Controller\+Manager Class Reference}
+\hypertarget{classControllerManager}{}\label{classControllerManager}\index{ControllerManager@{ControllerManager}}
+
+
+Clase encargada de manejar los controles de los juegos.  
+
+
+
+
+{\ttfamily \#include $<$Controller\+Manager.\+hpp$>$}
+
+
+
+Collaboration diagram for Controller\+Manager\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=210pt]{classControllerManager__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classControllerManager_a9888279ea2d5aede348d39d5efe913cc}\label{classControllerManager_a9888279ea2d5aede348d39d5efe913cc} 
+{\bfseries Controller\+Manager} ()
+\begin{DoxyCompactList}\small\item\em Constructor de la clase. \end{DoxyCompactList}\item 
+\Hypertarget{classControllerManager_a2907bd660f1a870b6d50aa07fdf745d9}\label{classControllerManager_a2907bd660f1a870b6d50aa07fdf745d9} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+Controller\+Manager} ()
+\begin{DoxyCompactList}\small\item\em Destructor de la clase. \end{DoxyCompactList}\item 
+\Hypertarget{classControllerManager_a53fcc8ef5ff8f6b44539af306edd11d7}\label{classControllerManager_a53fcc8ef5ff8f6b44539af306edd11d7} 
+void {\bfseries Clear} ()
+\begin{DoxyCompactList}\small\item\em funcion encargada de limpiar las teclas registradas \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classControllerManager_afb76cab20e4079e7e55f06f51c34e8de}{Add\+Action\+Key}} (const std\+::string \&action, int key\+Code)
+\begin{DoxyCompactList}\small\item\em funcion encargada de agregar una tecla y su accion \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classControllerManager_ae9dd42186315a9c4ac5345e720cd45d3}{Key\+Down}} (int key\+Code)
+\begin{DoxyCompactList}\small\item\em Funcion de activar una tecla. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classControllerManager_a307b3731844045f5eedcb7b61660bd22}{Key\+Up}} (int key\+Code)
+\begin{DoxyCompactList}\small\item\em Funcion de desmarcar una tecla. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classControllerManager_afdd49ee7ff4c9f5296e63c22a8d53fc2}{Is\+Action\+Activate}} (const std\+::string \&action)
+\begin{DoxyCompactList}\small\item\em funcion que se encarga de notificar si una accion esta activa \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classControllerManager_a21205ba3ddc42c6af776744a1d44e468}{Add\+Mouse\+Button}} (const std\+::string \&name, int button\+Code)
+\begin{DoxyCompactList}\small\item\em Funcion encargada de agregar un boton de mouse. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classControllerManager_a7c45f3722d7af86f965b3eda8cf9f42e}{Mouse\+Button\+Down}} (int button\+Code)
+\begin{DoxyCompactList}\small\item\em funcion encargada de marcar como activa un boton de mouse \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classControllerManager_a5a47f6c869bcd435dc5eb7e68d6ae100}{Mouse\+Button\+Up}} (int button\+Code)
+\begin{DoxyCompactList}\small\item\em funcion encargada de marcar como desactiva un boton de mouse \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classControllerManager_adada9a48cfbfed2ff647d72f186f5016}{Is\+Mouse\+Button\+Down}} (const std\+::string \&name)
+\begin{DoxyCompactList}\small\item\em funcion encargada de notificar si la tecla de mouse esta presionada \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classControllerManager_a242fc93e82a562885f9dbd67b298cd90}{Set\+Mouse\+Position}} (int x, int y)
+\begin{DoxyCompactList}\small\item\em funcion que setea la posicion del mouse \end{DoxyCompactList}\item 
+std\+::tuple$<$ int, int $>$ \mbox{\hyperlink{classControllerManager_ac6fd76205ef4622757f8f0cb77126596}{Get\+Mouse\+Position}} ()
+\begin{DoxyCompactList}\small\item\em funcion encargada de retornar la posicion del mouse \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Clase encargada de manejar los controles de los juegos. 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classControllerManager_afb76cab20e4079e7e55f06f51c34e8de}\label{classControllerManager_afb76cab20e4079e7e55f06f51c34e8de} 
+\index{ControllerManager@{ControllerManager}!AddActionKey@{AddActionKey}}
+\index{AddActionKey@{AddActionKey}!ControllerManager@{ControllerManager}}
+\doxysubsubsection{\texorpdfstring{AddActionKey()}{AddActionKey()}}
+{\footnotesize\ttfamily void Controller\+Manager\+::\+Add\+Action\+Key (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{action,  }\item[{int}]{key\+Code }\end{DoxyParamCaption})}
+
+
+
+funcion encargada de agregar una tecla y su accion 
+
+
+\begin{DoxyParams}{Parameters}
+{\em const} & std\+::string\& action, \\
+\hline
+{\em int} & key\+Code \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classControllerManager_a21205ba3ddc42c6af776744a1d44e468}\label{classControllerManager_a21205ba3ddc42c6af776744a1d44e468} 
+\index{ControllerManager@{ControllerManager}!AddMouseButton@{AddMouseButton}}
+\index{AddMouseButton@{AddMouseButton}!ControllerManager@{ControllerManager}}
+\doxysubsubsection{\texorpdfstring{AddMouseButton()}{AddMouseButton()}}
+{\footnotesize\ttfamily void Controller\+Manager\+::\+Add\+Mouse\+Button (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name,  }\item[{int}]{button\+Code }\end{DoxyParamCaption})}
+
+
+
+Funcion encargada de agregar un boton de mouse. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em const} & std\+::string\& name \\
+\hline
+{\em int} & button\+Code \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classControllerManager_ac6fd76205ef4622757f8f0cb77126596}\label{classControllerManager_ac6fd76205ef4622757f8f0cb77126596} 
+\index{ControllerManager@{ControllerManager}!GetMousePosition@{GetMousePosition}}
+\index{GetMousePosition@{GetMousePosition}!ControllerManager@{ControllerManager}}
+\doxysubsubsection{\texorpdfstring{GetMousePosition()}{GetMousePosition()}}
+{\footnotesize\ttfamily std\+::tuple$<$ int, int $>$ Controller\+Manager\+::\+Get\+Mouse\+Position (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+funcion encargada de retornar la posicion del mouse 
+
+\begin{DoxyReturn}{Returns}
+std\+::tuple$<$int,int$>$ 
+\end{DoxyReturn}
+\Hypertarget{classControllerManager_afdd49ee7ff4c9f5296e63c22a8d53fc2}\label{classControllerManager_afdd49ee7ff4c9f5296e63c22a8d53fc2} 
+\index{ControllerManager@{ControllerManager}!IsActionActivate@{IsActionActivate}}
+\index{IsActionActivate@{IsActionActivate}!ControllerManager@{ControllerManager}}
+\doxysubsubsection{\texorpdfstring{IsActionActivate()}{IsActionActivate()}}
+{\footnotesize\ttfamily bool Controller\+Manager\+::\+Is\+Action\+Activate (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{action }\end{DoxyParamCaption})}
+
+
+
+funcion que se encarga de notificar si una accion esta activa 
+
+
+\begin{DoxyParams}{Parameters}
+{\em const} & std\+::string\& action, \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+\Hypertarget{classControllerManager_adada9a48cfbfed2ff647d72f186f5016}\label{classControllerManager_adada9a48cfbfed2ff647d72f186f5016} 
+\index{ControllerManager@{ControllerManager}!IsMouseButtonDown@{IsMouseButtonDown}}
+\index{IsMouseButtonDown@{IsMouseButtonDown}!ControllerManager@{ControllerManager}}
+\doxysubsubsection{\texorpdfstring{IsMouseButtonDown()}{IsMouseButtonDown()}}
+{\footnotesize\ttfamily bool Controller\+Manager\+::\+Is\+Mouse\+Button\+Down (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name }\end{DoxyParamCaption})}
+
+
+
+funcion encargada de notificar si la tecla de mouse esta presionada 
+
+
+\begin{DoxyParams}{Parameters}
+{\em const} & std\+::string\& name \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+\Hypertarget{classControllerManager_ae9dd42186315a9c4ac5345e720cd45d3}\label{classControllerManager_ae9dd42186315a9c4ac5345e720cd45d3} 
+\index{ControllerManager@{ControllerManager}!KeyDown@{KeyDown}}
+\index{KeyDown@{KeyDown}!ControllerManager@{ControllerManager}}
+\doxysubsubsection{\texorpdfstring{KeyDown()}{KeyDown()}}
+{\footnotesize\ttfamily void Controller\+Manager\+::\+Key\+Down (\begin{DoxyParamCaption}\item[{int}]{key\+Code }\end{DoxyParamCaption})}
+
+
+
+Funcion de activar una tecla. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em int} & key\+Code \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classControllerManager_a307b3731844045f5eedcb7b61660bd22}\label{classControllerManager_a307b3731844045f5eedcb7b61660bd22} 
+\index{ControllerManager@{ControllerManager}!KeyUp@{KeyUp}}
+\index{KeyUp@{KeyUp}!ControllerManager@{ControllerManager}}
+\doxysubsubsection{\texorpdfstring{KeyUp()}{KeyUp()}}
+{\footnotesize\ttfamily void Controller\+Manager\+::\+Key\+Up (\begin{DoxyParamCaption}\item[{int}]{key\+Code }\end{DoxyParamCaption})}
+
+
+
+Funcion de desmarcar una tecla. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em int} & key\+Code \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classControllerManager_a7c45f3722d7af86f965b3eda8cf9f42e}\label{classControllerManager_a7c45f3722d7af86f965b3eda8cf9f42e} 
+\index{ControllerManager@{ControllerManager}!MouseButtonDown@{MouseButtonDown}}
+\index{MouseButtonDown@{MouseButtonDown}!ControllerManager@{ControllerManager}}
+\doxysubsubsection{\texorpdfstring{MouseButtonDown()}{MouseButtonDown()}}
+{\footnotesize\ttfamily void Controller\+Manager\+::\+Mouse\+Button\+Down (\begin{DoxyParamCaption}\item[{int}]{button\+Code }\end{DoxyParamCaption})}
+
+
+
+funcion encargada de marcar como activa un boton de mouse 
+
+
+\begin{DoxyParams}{Parameters}
+{\em int} & button\+Code \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classControllerManager_a5a47f6c869bcd435dc5eb7e68d6ae100}\label{classControllerManager_a5a47f6c869bcd435dc5eb7e68d6ae100} 
+\index{ControllerManager@{ControllerManager}!MouseButtonUp@{MouseButtonUp}}
+\index{MouseButtonUp@{MouseButtonUp}!ControllerManager@{ControllerManager}}
+\doxysubsubsection{\texorpdfstring{MouseButtonUp()}{MouseButtonUp()}}
+{\footnotesize\ttfamily void Controller\+Manager\+::\+Mouse\+Button\+Up (\begin{DoxyParamCaption}\item[{int}]{button\+Code }\end{DoxyParamCaption})}
+
+
+
+funcion encargada de marcar como desactiva un boton de mouse 
+
+
+\begin{DoxyParams}{Parameters}
+{\em int} & button\+Code \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classControllerManager_a242fc93e82a562885f9dbd67b298cd90}\label{classControllerManager_a242fc93e82a562885f9dbd67b298cd90} 
+\index{ControllerManager@{ControllerManager}!SetMousePosition@{SetMousePosition}}
+\index{SetMousePosition@{SetMousePosition}!ControllerManager@{ControllerManager}}
+\doxysubsubsection{\texorpdfstring{SetMousePosition()}{SetMousePosition()}}
+{\footnotesize\ttfamily void Controller\+Manager\+::\+Set\+Mouse\+Position (\begin{DoxyParamCaption}\item[{int}]{x,  }\item[{int}]{y }\end{DoxyParamCaption})}
+
+
+
+funcion que setea la posicion del mouse 
+
+
+\begin{DoxyParams}{Parameters}
+{\em int} & x \\
+\hline
+{\em int} & y \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+src/\+Controller\+Manager/Controller\+Manager.\+hpp\item 
+src/\+Controller\+Manager/Controller\+Manager.\+cpp\end{DoxyCompactItemize}

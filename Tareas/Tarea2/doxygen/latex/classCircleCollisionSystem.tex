@@ -1,0 +1,133 @@
+\doxysection{Circle\+Collision\+System Class Reference}
+\hypertarget{classCircleCollisionSystem}{}\label{classCircleCollisionSystem}\index{CircleCollisionSystem@{CircleCollisionSystem}}
+
+
+Sistema encargado de manejar las colisiones circulares de las entidades.  
+
+
+
+
+{\ttfamily \#include $<$Circle\+Collision\+System.\+hpp$>$}
+
+
+
+Inheritance diagram for Circle\+Collision\+System\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=240pt]{classCircleCollisionSystem__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Circle\+Collision\+System\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=240pt]{classCircleCollisionSystem__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classCircleCollisionSystem_a9f24d0c9e8caa8b3ce340bd663a2e0d1}{Circle\+Collision\+System}} ()
+\begin{DoxyCompactList}\small\item\em Constructor de la clase. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classCircleCollisionSystem_a915032da475d8b7f47eb0d3d529b502c}{Update}} (std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classEventManager}{Event\+Manager}} $>$ \&event\+Manager)
+\begin{DoxyCompactList}\small\item\em Fucnion encargada de emitir evetos de colisiones. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classCircleCollisionSystem_a93ba5f4e49c9e61a0e9a91ea8704612f}{Check\+Circular\+Collision}} (int a\+Radius, int b\+Radius, glm\+::vec2 a\+Pos, glm\+::vec2 b\+Pos)
+\begin{DoxyCompactList}\small\item\em funcion encargadad de carcular las colisiones circulares \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classSystem}{System}}}
+\begin{DoxyCompactItemize}
+\item 
+void {\bfseries Add\+Entity\+To\+System} (\mbox{\hyperlink{classEntity}{Entity}} entity)
+\item 
+void {\bfseries Remove\+Entity\+From\+System} (\mbox{\hyperlink{classEntity}{Entity}} entity)
+\item 
+std\+::vector$<$ \mbox{\hyperlink{classEntity}{Entity}} $>$ {\bfseries Get\+System\+Entities} () const
+\item 
+const Signature \& {\bfseries Get\+Component\+Siganture} () const
+\item 
+{\footnotesize template$<$typename TComponent $>$ }\\void {\bfseries Required\+Component} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Sistema encargado de manejar las colisiones circulares de las entidades. 
+
+Hereda publicamente de \doxylink{classSystem}{System} \begin{DoxySeeAlso}{See also}
+\doxylink{classSystem}{System} 
+\end{DoxySeeAlso}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classCircleCollisionSystem_a9f24d0c9e8caa8b3ce340bd663a2e0d1}\label{classCircleCollisionSystem_a9f24d0c9e8caa8b3ce340bd663a2e0d1} 
+\index{CircleCollisionSystem@{CircleCollisionSystem}!CircleCollisionSystem@{CircleCollisionSystem}}
+\index{CircleCollisionSystem@{CircleCollisionSystem}!CircleCollisionSystem@{CircleCollisionSystem}}
+\doxysubsubsection{\texorpdfstring{CircleCollisionSystem()}{CircleCollisionSystem()}}
+{\footnotesize\ttfamily Circle\+Collision\+System\+::\+Circle\+Collision\+System (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor de la clase. 
+
+Especifica las componentes que necesita tener una entidad para que pueda ser utilizada por el sistema 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classCircleCollisionSystem_a93ba5f4e49c9e61a0e9a91ea8704612f}\label{classCircleCollisionSystem_a93ba5f4e49c9e61a0e9a91ea8704612f} 
+\index{CircleCollisionSystem@{CircleCollisionSystem}!CheckCircularCollision@{CheckCircularCollision}}
+\index{CheckCircularCollision@{CheckCircularCollision}!CircleCollisionSystem@{CircleCollisionSystem}}
+\doxysubsubsection{\texorpdfstring{CheckCircularCollision()}{CheckCircularCollision()}}
+{\footnotesize\ttfamily bool Circle\+Collision\+System\+::\+Check\+Circular\+Collision (\begin{DoxyParamCaption}\item[{int}]{a\+Radius,  }\item[{int}]{b\+Radius,  }\item[{glm\+::vec2}]{a\+Pos,  }\item[{glm\+::vec2}]{b\+Pos }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+funcion encargadad de carcular las colisiones circulares 
+
+
+\begin{DoxyParams}{Parameters}
+{\em int} & a\+Radius, radio de la entidad a \\
+\hline
+{\em int} & b\+Radius, radio de la entidad b \\
+\hline
+{\em glm\+::vec2} & a\+Pos, posicion de la entidad a \\
+\hline
+{\em glm\+::vec2} & b\+Pos, posicion de la entidad b \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+bool, valor de falso o verdadero 
+\end{DoxyReturn}
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classCircleCollisionSystem_a93ba5f4e49c9e61a0e9a91ea8704612f_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classCircleCollisionSystem_a915032da475d8b7f47eb0d3d529b502c}\label{classCircleCollisionSystem_a915032da475d8b7f47eb0d3d529b502c} 
+\index{CircleCollisionSystem@{CircleCollisionSystem}!Update@{Update}}
+\index{Update@{Update}!CircleCollisionSystem@{CircleCollisionSystem}}
+\doxysubsubsection{\texorpdfstring{Update()}{Update()}}
+{\footnotesize\ttfamily void Circle\+Collision\+System\+::\+Update (\begin{DoxyParamCaption}\item[{std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classEventManager}{Event\+Manager}} $>$ \&}]{event\+Manager }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Fucnion encargada de emitir evetos de colisiones. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em std\+::unique\+\_\+ptr$<$\+Event\+Manager$>$\&} & event\+Manager, permite emitir eventos \\
+\hline
+\end{DoxyParams}
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classCircleCollisionSystem_a915032da475d8b7f47eb0d3d529b502c_cgraph}
+\end{center}
+\end{figure}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+src/\+Systems/Circle\+Collision\+System.\+hpp\end{DoxyCompactItemize}

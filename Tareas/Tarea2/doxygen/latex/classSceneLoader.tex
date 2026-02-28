@@ -1,0 +1,66 @@
+\doxysection{Scene\+Loader Class Reference}
+\hypertarget{classSceneLoader}{}\label{classSceneLoader}\index{SceneLoader@{SceneLoader}}
+
+
+Clase encargada de la carga de los niveles de los juegos.  
+
+
+
+
+{\ttfamily \#include $<$Scene\+Loader.\+hpp$>$}
+
+
+
+Collaboration diagram for Scene\+Loader\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=180pt]{classSceneLoader__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classSceneLoader_a3b259dbd31c787f0cd7a6b63bd3cd200}\label{classSceneLoader_a3b259dbd31c787f0cd7a6b63bd3cd200} 
+{\bfseries Scene\+Loader} ()
+\begin{DoxyCompactList}\small\item\em Constructor de la clase. \end{DoxyCompactList}\item 
+\Hypertarget{classSceneLoader_afc074d4a248b09c0795754af0d90d43c}\label{classSceneLoader_afc074d4a248b09c0795754af0d90d43c} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+Scene\+Loader} ()
+\begin{DoxyCompactList}\small\item\em Destructor de la clase. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classSceneLoader_aea760503e4e9e888cdc98c269d2bcdf5}{Load\+Scene}} (const std\+::string \&scene\+Path, sol\+::state \&lua, std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classAssetManager}{Asset\+Manager}} $>$ \&asset\+Manager, std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classControllerManager}{Controller\+Manager}} $>$ \&controller\+Manager, std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classRegistry}{Registry}} $>$ \&registry, SDL\+\_\+\+Renderer \texorpdfstring{$\ast$}{*}renderer)
+\begin{DoxyCompactList}\small\item\em Funcion encargada de hacer la carga de las escenas desde los archivos de configuracion de lua. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Clase encargada de la carga de los niveles de los juegos. 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classSceneLoader_aea760503e4e9e888cdc98c269d2bcdf5}\label{classSceneLoader_aea760503e4e9e888cdc98c269d2bcdf5} 
+\index{SceneLoader@{SceneLoader}!LoadScene@{LoadScene}}
+\index{LoadScene@{LoadScene}!SceneLoader@{SceneLoader}}
+\doxysubsubsection{\texorpdfstring{LoadScene()}{LoadScene()}}
+{\footnotesize\ttfamily void Scene\+Loader\+::\+Load\+Scene (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{scene\+Path,  }\item[{sol\+::state \&}]{lua,  }\item[{std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classAssetManager}{Asset\+Manager}} $>$ \&}]{asset\+Manager,  }\item[{std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classControllerManager}{Controller\+Manager}} $>$ \&}]{controller\+Manager,  }\item[{std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classRegistry}{Registry}} $>$ \&}]{registry,  }\item[{SDL\+\_\+\+Renderer \texorpdfstring{$\ast$}{*}}]{renderer }\end{DoxyParamCaption})}
+
+
+
+Funcion encargada de hacer la carga de las escenas desde los archivos de configuracion de lua. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em const} & std\+::string\& scene\+Path, \\
+\hline
+{\em sol\+::state\&} & lua, \\
+\hline
+{\em std\+::unique\+\_\+ptr$<$\+Asset\+Manager$>$\&} & asset\+Manager, \\
+\hline
+{\em std\+::unique\+\_\+ptr$<$\+Controller\+Manager$>$\&} & controller\+Manager, \\
+\hline
+{\em std\+::unique\+\_\+ptr$<$\+Registry$>$\&} & registry, SDL\+\_\+\+Renderer\texorpdfstring{$\ast$}{*} renderer \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+src/\+Scene\+Manager/Scene\+Loader.\+hpp\item 
+src/\+Scene\+Manager/Scene\+Loader.\+cpp\end{DoxyCompactItemize}

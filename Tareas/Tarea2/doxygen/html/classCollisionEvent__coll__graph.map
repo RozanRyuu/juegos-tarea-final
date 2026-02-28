@@ -1,0 +1,9 @@
+<map id="CollisionEvent" name="CollisionEvent">
+<area shape="rect" id="Node000001" title="Clase de evento especifico para las colisiones, este contiene la informacion correcpondiente al event..." alt="" coords="5,676,137,741"/>
+<area shape="rect" id="Node000002" href="$classEvent.html" title="Clase que funciona como una interfaz para que otras puedan heredar de ella." alt="" coords="12,433,88,499"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="57,512,71,676,66,676,51,512"/>
+<area shape="rect" id="Node000003" href="$classEntity.html" title=" " alt="" coords="113,333,281,599"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="130,600,98,663,93,660,126,598"/>
+<area shape="rect" id="Node000004" href="$classRegistry.html" title=" " alt="" coords="113,5,281,271"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="199,271,199,317,194,317,194,271"/>
+</map>

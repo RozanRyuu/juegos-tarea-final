@@ -1,0 +1,108 @@
+\doxysection{Game Class Reference}
+\hypertarget{classGame}{}\label{classGame}\index{Game@{Game}}
+
+
+Clase game principal, se encarga de contener todos los elementos.  
+
+
+
+
+{\ttfamily \#include $<$Game.\+hpp$>$}
+
+
+
+Collaboration diagram for Game\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=191pt]{classGame__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classGame_a555a9e4719fd49971765a2ab8b090b5c}\label{classGame_a555a9e4719fd49971765a2ab8b090b5c} 
+void {\bfseries Init} ()
+\begin{DoxyCompactList}\small\item\em Funcion encargada de inicializar los componentes necesaarios para la ejecucion del motor. \end{DoxyCompactList}\item 
+\Hypertarget{classGame_a96341ca5b54d90adc3ecb3bf0bcd2312}\label{classGame_a96341ca5b54d90adc3ecb3bf0bcd2312} 
+void {\bfseries Run} ()
+\begin{DoxyCompactList}\small\item\em Funcion encargada de correr el motor. \end{DoxyCompactList}\item 
+\Hypertarget{classGame_a0311a22e53ddb906aa1024efdced0e2f}\label{classGame_a0311a22e53ddb906aa1024efdced0e2f} 
+void {\bfseries Destroy} ()
+\begin{DoxyCompactList}\small\item\em Funcion encargada de realizar la limpieza final del motor. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{classGame}{Game}} \& \mbox{\hyperlink{classGame_a689dc1143da4a51248eb9feeed5b2aba}{Get\+Instance}} ()
+\begin{DoxyCompactList}\small\item\em Funcion encargada de retornar la instancia de game. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classGame_a5cc348b64b628b0eadbbe11b7e3d716f}\label{classGame_a5cc348b64b628b0eadbbe11b7e3d716f} 
+int {\bfseries window\+Width} = 0
+\item 
+\Hypertarget{classGame_a22929ac87c9bed19a25e930eaa9892e5}\label{classGame_a22929ac87c9bed19a25e930eaa9892e5} 
+int {\bfseries windowheigth} = 0
+\item 
+\Hypertarget{classGame_ae09d2c084b4d20df42d7c794bc4a0ef2}\label{classGame_ae09d2c084b4d20df42d7c794bc4a0ef2} 
+int {\bfseries map\+Width} = 0
+\item 
+\Hypertarget{classGame_aba107282a8685790fe4a07319e595b43}\label{classGame_aba107282a8685790fe4a07319e595b43} 
+int {\bfseries map\+Heigth} = 0
+\item 
+\Hypertarget{classGame_ae5164c37c0dc74cfb56041174017bf57}\label{classGame_ae5164c37c0dc74cfb56041174017bf57} 
+SDL\+\_\+\+Renderer \texorpdfstring{$\ast$}{*} {\bfseries renderer} = nullptr
+\item 
+\Hypertarget{classGame_a5a3c45715c2401041d0f5fab1d1ac9bc}\label{classGame_a5a3c45715c2401041d0f5fab1d1ac9bc} 
+Mix\+\_\+\+Music \texorpdfstring{$\ast$}{*} {\bfseries background\+Music}
+\item 
+\Hypertarget{classGame_a12ed49dbe5d7b4140716679f9ba28f49}\label{classGame_a12ed49dbe5d7b4140716679f9ba28f49} 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classControllerManager}{Controller\+Manager}} $>$ {\bfseries controller\+Manager}
+\item 
+\Hypertarget{classGame_ae3a5f7864602c8de404ab19e1b667543}\label{classGame_ae3a5f7864602c8de404ab19e1b667543} 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classAssetManager}{Asset\+Manager}} $>$ {\bfseries asset\+Manager}
+\item 
+\Hypertarget{classGame_ab9ec8204418df1ecb54b9522fc7fac0a}\label{classGame_ab9ec8204418df1ecb54b9522fc7fac0a} 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classRegistry}{Registry}} $>$ {\bfseries registry}
+\item 
+\Hypertarget{classGame_a07c4f2f1c8795ba30ac68a5d05c56d6e}\label{classGame_a07c4f2f1c8795ba30ac68a5d05c56d6e} 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classEventManager}{Event\+Manager}} $>$ {\bfseries event\+Manager}
+\item 
+\Hypertarget{classGame_a7a5fecf4173a685208f485e95eeda913}\label{classGame_a7a5fecf4173a685208f485e95eeda913} 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classSceneManager}{Scene\+Manager}} $>$ {\bfseries scene\+Manager}
+\item 
+\Hypertarget{classGame_a62b0a47833567f7333f9e2ec95bf2d79}\label{classGame_a62b0a47833567f7333f9e2ec95bf2d79} 
+sol\+::state {\bfseries lua}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Clase game principal, se encarga de contener todos los elementos. 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classGame_a689dc1143da4a51248eb9feeed5b2aba}\label{classGame_a689dc1143da4a51248eb9feeed5b2aba} 
+\index{Game@{Game}!GetInstance@{GetInstance}}
+\index{GetInstance@{GetInstance}!Game@{Game}}
+\doxysubsubsection{\texorpdfstring{GetInstance()}{GetInstance()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classGame}{Game}} \& Game\+::\+Get\+Instance (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Funcion encargada de retornar la instancia de game. 
+
+\begin{DoxyReturn}{Returns}
+\doxylink{classGame}{Game}\& 
+\end{DoxyReturn}
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classGame_a689dc1143da4a51248eb9feeed5b2aba_icgraph}
+\end{center}
+\end{figure}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+src/\+Game/Game.\+hpp\item 
+src/\+Game/Game.\+cpp\end{DoxyCompactItemize}

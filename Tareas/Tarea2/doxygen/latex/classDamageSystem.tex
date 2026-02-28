@@ -1,0 +1,124 @@
+\doxysection{Damage\+System Class Reference}
+\hypertarget{classDamageSystem}{}\label{classDamageSystem}\index{DamageSystem@{DamageSystem}}
+
+
+Sistema encargado de manejar los eventos de da;o.  
+
+
+
+
+{\ttfamily \#include $<$Damage\+System.\+hpp$>$}
+
+
+
+Inheritance diagram for Damage\+System\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=240pt]{classDamageSystem__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Damage\+System\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=240pt]{classDamageSystem__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classDamageSystem_aa7beb30dc530f19dd3dcef56c2941a3b}{Damage\+System}} ()
+\begin{DoxyCompactList}\small\item\em Constructor de la clase. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classDamageSystem_a791a630be7d9ec4a6d1d38509460a5ce}{Subscribe\+To\+Collision\+Event}} (std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classEventManager}{Event\+Manager}} $>$ \&event\+Manager)
+\begin{DoxyCompactList}\small\item\em funcion encargadad de suscribirse al evento de colision \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classDamageSystem_a5ca0f5cd89b13034d19702ae11d4c323}{On\+Collision}} (\mbox{\hyperlink{classCollisionEvent}{Collision\+Event}} \&e)
+\begin{DoxyCompactList}\small\item\em funcion encargadad de resolver las colisiones \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classSystem}{System}}}
+\begin{DoxyCompactItemize}
+\item 
+void {\bfseries Add\+Entity\+To\+System} (\mbox{\hyperlink{classEntity}{Entity}} entity)
+\item 
+void {\bfseries Remove\+Entity\+From\+System} (\mbox{\hyperlink{classEntity}{Entity}} entity)
+\item 
+std\+::vector$<$ \mbox{\hyperlink{classEntity}{Entity}} $>$ {\bfseries Get\+System\+Entities} () const
+\item 
+const Signature \& {\bfseries Get\+Component\+Siganture} () const
+\item 
+{\footnotesize template$<$typename TComponent $>$ }\\void {\bfseries Required\+Component} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Sistema encargado de manejar los eventos de da;o. 
+
+Hereda publicamente de \doxylink{classSystem}{System} \begin{DoxySeeAlso}{See also}
+\doxylink{classSystem}{System} 
+\end{DoxySeeAlso}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classDamageSystem_aa7beb30dc530f19dd3dcef56c2941a3b}\label{classDamageSystem_aa7beb30dc530f19dd3dcef56c2941a3b} 
+\index{DamageSystem@{DamageSystem}!DamageSystem@{DamageSystem}}
+\index{DamageSystem@{DamageSystem}!DamageSystem@{DamageSystem}}
+\doxysubsubsection{\texorpdfstring{DamageSystem()}{DamageSystem()}}
+{\footnotesize\ttfamily Damage\+System\+::\+Damage\+System (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor de la clase. 
+
+Especifica las componentes que necesita tener una entidad para que pueda ser utilizada por el sistema 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classDamageSystem_a5ca0f5cd89b13034d19702ae11d4c323}\label{classDamageSystem_a5ca0f5cd89b13034d19702ae11d4c323} 
+\index{DamageSystem@{DamageSystem}!OnCollision@{OnCollision}}
+\index{OnCollision@{OnCollision}!DamageSystem@{DamageSystem}}
+\doxysubsubsection{\texorpdfstring{OnCollision()}{OnCollision()}}
+{\footnotesize\ttfamily void Damage\+System\+::\+On\+Collision (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classCollisionEvent}{Collision\+Event}} \&}]{e }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+funcion encargadad de resolver las colisiones 
+
+
+\begin{DoxyParams}{Parameters}
+{\em Collision\+Event\&} & e, trae los datos del evento \\
+\hline
+\end{DoxyParams}
+Here is the caller graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classDamageSystem_a5ca0f5cd89b13034d19702ae11d4c323_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classDamageSystem_a791a630be7d9ec4a6d1d38509460a5ce}\label{classDamageSystem_a791a630be7d9ec4a6d1d38509460a5ce} 
+\index{DamageSystem@{DamageSystem}!SubscribeToCollisionEvent@{SubscribeToCollisionEvent}}
+\index{SubscribeToCollisionEvent@{SubscribeToCollisionEvent}!DamageSystem@{DamageSystem}}
+\doxysubsubsection{\texorpdfstring{SubscribeToCollisionEvent()}{SubscribeToCollisionEvent()}}
+{\footnotesize\ttfamily void Damage\+System\+::\+Subscribe\+To\+Collision\+Event (\begin{DoxyParamCaption}\item[{std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classEventManager}{Event\+Manager}} $>$ \&}]{event\+Manager }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+funcion encargadad de suscribirse al evento de colision 
+
+
+\begin{DoxyParams}{Parameters}
+{\em std\+::unique\+\_\+ptr$<$\+Event\+Manager$>$\&} & event\+Manager, sirve para suscri birse al evento \\
+\hline
+\end{DoxyParams}
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classDamageSystem_a791a630be7d9ec4a6d1d38509460a5ce_cgraph}
+\end{center}
+\end{figure}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+src/\+Systems/Damage\+System.\+hpp\end{DoxyCompactItemize}

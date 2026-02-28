@@ -1,0 +1,93 @@
+\doxysection{Box\+Collider\+System Class Reference}
+\hypertarget{classBoxColliderSystem}{}\label{classBoxColliderSystem}\index{BoxColliderSystem@{BoxColliderSystem}}
+
+
+Sistema encargado de manejar las collisiones del componente.  
+
+
+
+
+{\ttfamily \#include $<$Box\+Collision\+System.\+hpp$>$}
+
+
+
+Inheritance diagram for Box\+Collider\+System\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=240pt]{classBoxColliderSystem__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Box\+Collider\+System\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=240pt]{classBoxColliderSystem__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classBoxColliderSystem_afd4b2ab3dd0beb6b426ab60f67405794}{Box\+Collider\+System}} ()
+\begin{DoxyCompactList}\small\item\em Constructor de la clase. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classBoxColliderSystem_a6b3596c2dcbd44e4aef6940afcb42560}{Update}} (sol\+::state \&lua)
+\begin{DoxyCompactList}\small\item\em Fucnion encargada de las animaciones de los sprites. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classSystem}{System}}}
+\begin{DoxyCompactItemize}
+\item 
+void {\bfseries Add\+Entity\+To\+System} (\mbox{\hyperlink{classEntity}{Entity}} entity)
+\item 
+void {\bfseries Remove\+Entity\+From\+System} (\mbox{\hyperlink{classEntity}{Entity}} entity)
+\item 
+std\+::vector$<$ \mbox{\hyperlink{classEntity}{Entity}} $>$ {\bfseries Get\+System\+Entities} () const
+\item 
+const Signature \& {\bfseries Get\+Component\+Siganture} () const
+\item 
+{\footnotesize template$<$typename TComponent $>$ }\\void {\bfseries Required\+Component} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Sistema encargado de manejar las collisiones del componente. 
+
+Hereda publicamente de \doxylink{classSystem}{System} \begin{DoxySeeAlso}{See also}
+\doxylink{classSystem}{System} 
+\end{DoxySeeAlso}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classBoxColliderSystem_afd4b2ab3dd0beb6b426ab60f67405794}\label{classBoxColliderSystem_afd4b2ab3dd0beb6b426ab60f67405794} 
+\index{BoxColliderSystem@{BoxColliderSystem}!BoxColliderSystem@{BoxColliderSystem}}
+\index{BoxColliderSystem@{BoxColliderSystem}!BoxColliderSystem@{BoxColliderSystem}}
+\doxysubsubsection{\texorpdfstring{BoxColliderSystem()}{BoxColliderSystem()}}
+{\footnotesize\ttfamily Box\+Collider\+System\+::\+Box\+Collider\+System (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor de la clase. 
+
+Especifica las componentes que necesita tener una entidad para que pueda ser utilizada por el systema 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classBoxColliderSystem_a6b3596c2dcbd44e4aef6940afcb42560}\label{classBoxColliderSystem_a6b3596c2dcbd44e4aef6940afcb42560} 
+\index{BoxColliderSystem@{BoxColliderSystem}!Update@{Update}}
+\index{Update@{Update}!BoxColliderSystem@{BoxColliderSystem}}
+\doxysubsubsection{\texorpdfstring{Update()}{Update()}}
+{\footnotesize\ttfamily void Box\+Collider\+System\+::\+Update (\begin{DoxyParamCaption}\item[{sol\+::state \&}]{lua }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Fucnion encargada de las animaciones de los sprites. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em sol\+::state\&} & lua \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+src/\+Systems/Box\+Collision\+System.\+hpp\end{DoxyCompactItemize}

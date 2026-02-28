@@ -1,0 +1,76 @@
+\doxysection{Shoot\+Enemy\+System Class Reference}
+\hypertarget{classShootEnemySystem}{}\label{classShootEnemySystem}\index{ShootEnemySystem@{ShootEnemySystem}}
+
+
+Sistema encargado manejar las balas de los enemigos.  
+
+
+
+
+{\ttfamily \#include $<$Shoot\+Enemy\+System.\+hpp$>$}
+
+
+
+Inheritance diagram for Shoot\+Enemy\+System\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=240pt]{classShootEnemySystem__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Shoot\+Enemy\+System\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=240pt]{classShootEnemySystem__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classShootEnemySystem_afd9191c3ce0080b92d342c9e583cf77d}{Shoot\+Enemy\+System}} ()
+\begin{DoxyCompactList}\small\item\em Constructor de la clase. \end{DoxyCompactList}\item 
+\Hypertarget{classShootEnemySystem_ae93c835512d3177dbc172822764590a6}\label{classShootEnemySystem_ae93c835512d3177dbc172822764590a6} 
+void {\bfseries Update} ()
+\begin{DoxyCompactList}\small\item\em funcion encargada de crear los disparos enemigos si su tiempo de cooldown se termina \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classSystem}{System}}}
+\begin{DoxyCompactItemize}
+\item 
+void {\bfseries Add\+Entity\+To\+System} (\mbox{\hyperlink{classEntity}{Entity}} entity)
+\item 
+void {\bfseries Remove\+Entity\+From\+System} (\mbox{\hyperlink{classEntity}{Entity}} entity)
+\item 
+std\+::vector$<$ \mbox{\hyperlink{classEntity}{Entity}} $>$ {\bfseries Get\+System\+Entities} () const
+\item 
+const Signature \& {\bfseries Get\+Component\+Siganture} () const
+\item 
+{\footnotesize template$<$typename TComponent $>$ }\\void {\bfseries Required\+Component} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Sistema encargado manejar las balas de los enemigos. 
+
+Hereda publicamente de \doxylink{classSystem}{System} \begin{DoxySeeAlso}{See also}
+\doxylink{classSystem}{System} 
+\end{DoxySeeAlso}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classShootEnemySystem_afd9191c3ce0080b92d342c9e583cf77d}\label{classShootEnemySystem_afd9191c3ce0080b92d342c9e583cf77d} 
+\index{ShootEnemySystem@{ShootEnemySystem}!ShootEnemySystem@{ShootEnemySystem}}
+\index{ShootEnemySystem@{ShootEnemySystem}!ShootEnemySystem@{ShootEnemySystem}}
+\doxysubsubsection{\texorpdfstring{ShootEnemySystem()}{ShootEnemySystem()}}
+{\footnotesize\ttfamily Shoot\+Enemy\+System\+::\+Shoot\+Enemy\+System (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor de la clase. 
+
+Especifica las componentes que necesita tener una entidad para que pueda ser utilizada por el sistema 
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+src/\+Systems/Shoot\+Enemy\+System.\+hpp\end{DoxyCompactItemize}

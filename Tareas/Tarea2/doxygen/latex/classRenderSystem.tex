@@ -1,0 +1,100 @@
+\doxysection{Render\+System Class Reference}
+\hypertarget{classRenderSystem}{}\label{classRenderSystem}\index{RenderSystem@{RenderSystem}}
+
+
+Sistema encargado renderizar el juego.  
+
+
+
+
+{\ttfamily \#include $<$Render\+System.\+hpp$>$}
+
+
+
+Inheritance diagram for Render\+System\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=240pt]{classRenderSystem__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Render\+System\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=240pt]{classRenderSystem__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classRenderSystem_a20496a8f52c4eb755d4bfcaba2e98e1c}{Render\+System}} ()
+\begin{DoxyCompactList}\small\item\em Constructor de la clase. \end{DoxyCompactList}\item 
+\Hypertarget{classRenderSystem_a1838cd6142b9ba29bf086fd146d11f38}\label{classRenderSystem_a1838cd6142b9ba29bf086fd146d11f38} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+Render\+System} ()
+\begin{DoxyCompactList}\small\item\em Destructor de la clase. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classRenderSystem_a7a5bcb8fa7049eef551daf05d361eb48}{Update}} (SDL\+\_\+\+Renderer \texorpdfstring{$\ast$}{*}renderer, SDL\+\_\+\+Rect \&camera, const std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classAssetManager}{Asset\+Manager}} $>$ \&asset\+Manager)
+\begin{DoxyCompactList}\small\item\em funcion encargada de renderizar los elementos \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classSystem}{System}}}
+\begin{DoxyCompactItemize}
+\item 
+void {\bfseries Add\+Entity\+To\+System} (\mbox{\hyperlink{classEntity}{Entity}} entity)
+\item 
+void {\bfseries Remove\+Entity\+From\+System} (\mbox{\hyperlink{classEntity}{Entity}} entity)
+\item 
+std\+::vector$<$ \mbox{\hyperlink{classEntity}{Entity}} $>$ {\bfseries Get\+System\+Entities} () const
+\item 
+const Signature \& {\bfseries Get\+Component\+Siganture} () const
+\item 
+{\footnotesize template$<$typename TComponent $>$ }\\void {\bfseries Required\+Component} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Sistema encargado renderizar el juego. 
+
+Hereda publicamente de \doxylink{classSystem}{System} \begin{DoxySeeAlso}{See also}
+\doxylink{classSystem}{System} 
+\end{DoxySeeAlso}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classRenderSystem_a20496a8f52c4eb755d4bfcaba2e98e1c}\label{classRenderSystem_a20496a8f52c4eb755d4bfcaba2e98e1c} 
+\index{RenderSystem@{RenderSystem}!RenderSystem@{RenderSystem}}
+\index{RenderSystem@{RenderSystem}!RenderSystem@{RenderSystem}}
+\doxysubsubsection{\texorpdfstring{RenderSystem()}{RenderSystem()}}
+{\footnotesize\ttfamily Render\+System\+::\+Render\+System (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor de la clase. 
+
+Especifica las componentes que necesita tener una entidad para que pueda ser utilizada por el sistema 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classRenderSystem_a7a5bcb8fa7049eef551daf05d361eb48}\label{classRenderSystem_a7a5bcb8fa7049eef551daf05d361eb48} 
+\index{RenderSystem@{RenderSystem}!Update@{Update}}
+\index{Update@{Update}!RenderSystem@{RenderSystem}}
+\doxysubsubsection{\texorpdfstring{Update()}{Update()}}
+{\footnotesize\ttfamily void Render\+System\+::\+Update (\begin{DoxyParamCaption}\item[{SDL\+\_\+\+Renderer \texorpdfstring{$\ast$}{*}}]{renderer,  }\item[{SDL\+\_\+\+Rect \&}]{camera,  }\item[{const std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classAssetManager}{Asset\+Manager}} $>$ \&}]{asset\+Manager }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+funcion encargada de renderizar los elementos 
+
+
+\begin{DoxyParams}{Parameters}
+{\em SDL\+\_\+\+Renderer\texorpdfstring{$\ast$}{*}} & renderer, \\
+\hline
+{\em SDL\+\_\+\+Rect\&} & camera, \\
+\hline
+{\em const} & std\+::unique\+\_\+ptr$<$\+Asset\+Manager$>$\& asset\+Manager \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+src/\+Systems/Render\+System.\+hpp\end{DoxyCompactItemize}
